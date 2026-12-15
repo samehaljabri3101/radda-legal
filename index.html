@@ -4,33 +4,355 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ردَّة RADDA</title>
+<meta name="claude:search" content="A draft marketing home page for RADDA, a 2v2 rooftop kart football mobile game. Visitors switch between Arabic and English, see the characters, arenas and power-ups, and read a short FAQ. Dark navy game look with orange and teal, like an official mobile game landing page.">
+<meta name="description" content="ردَّة: كرة قدم 2 ضد 2 بالسيارات فوق الأسطح. قريبًا على iPhone.">
 <link rel="canonical" href="https://radda.app/">
-<style>body{margin:0;background:#0B0F19;color:#E5E7EB;font-family:Tajawal,"Segoe UI",Arial,sans-serif;line-height:1.75}
-.wrap{max-width:760px;margin:0 auto;padding:24px 20px 64px}
-header{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:14px;margin-bottom:8px}
-.logo{font-family:"Barlow Condensed",Arial,sans-serif;font-weight:700;font-size:28px;letter-spacing:2px;color:#FF9440}
-nav a{color:#22D6CE;text-decoration:none;margin:0 8px;font-size:15px}
-section{background:#161C2D;border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:8px 22px 20px;margin-top:22px}
-h1{font-size:24px;margin:18px 0 4px}h2{font-size:22px;color:#E8C46A}h3{font-size:17px;margin:22px 0 4px;color:#fff}
-p,li{font-size:15.5px;color:#D1D5DB}ul{padding-inline-start:22px}strong{color:#fff}
-.other{margin-top:28px;font-size:14px;color:#9CA3AF;text-align:center}.other a{color:#22D6CE}
-[dir=ltr]{font-family:"Barlow","Segoe UI",Arial,sans-serif}</style>
+<meta property="og:title" content="ردَّة RADDA">
+<meta property="og:description" content="كرة قدم 2 ضد 2 بالسيارات فوق الأسطح. قريبًا على iPhone.">
+<meta property="og:image" content="https://radda.app/assets/img/og.jpg">
+<meta property="og:url" content="https://radda.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<style>
+@font-face{font-family:Cairo;src:url(assets/fonts/Cairo-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:Cairo;src:url(assets/fonts/Cairo-Black.ttf) format("truetype");font-weight:900;font-display:swap}
+:root{color-scheme:dark;--bg:#0b1020;--bg2:#121a30;--card:#18213b;--line:rgba(255,255,255,.1);--ink:#eef1f8;--dim:#a9b1c7;--or:#ff7414;--or2:#ffa149;--tq:#22d6ce}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,"SF Arabic","Segoe UI",Tahoma,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.btn,.nav a,.lang{font-family:Cairo,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{margin:0;line-height:1.2}
+h2{font-size:clamp(28px,6vw,44px);font-weight:900}
+h3{font-size:19px}
+p{margin:0}
+a{color:var(--tq)}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+section{padding:64px 0}
+.lead{color:var(--dim);max-width:62ch;margin-top:10px;font-size:17px}
+.note{color:var(--dim);font-size:13px;margin-top:14px}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:14px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:38px;height:38px;border-radius:9px}
+.brand .wm{height:26px;width:auto}
+.nav{display:flex;gap:18px;margin-inline-start:auto}
+.nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+.nav a:hover{color:var(--or2)}
+.lang{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:0 16px;height:40px;font-size:15px;font-weight:700;cursor:pointer}
+.lang:focus-visible,.btn:focus-visible,.arw:focus-visible{outline:3px solid var(--tq);outline-offset:2px}
+@media(max-width:760px){.nav{display:none}.lang{margin-inline-start:auto}}
+
+/* hero */
+.hero{position:relative;padding:28px 0 0;background:var(--bg);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url(assets/img/hero.webp) center 30%/cover no-repeat;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,16,32,.35) 0%,rgba(11,16,32,.55) 45%,var(--bg) 92%)}
+.hero .wrap{position:relative;z-index:1;display:grid;justify-items:center;text-align:center}
+.logo{position:relative;width:min(78vw,420px);margin-top:12px}
+.logo .glow{position:absolute;inset:-22% -16%;width:132%;max-width:none;opacity:.9}
+.logo .main{position:relative}
+[lang=en] .logo{width:min(84vw,520px)}
+h1{font-size:clamp(22px,5vw,34px);font-weight:900;margin-top:14px}
+.hero .lead{margin-inline:auto;color:#d5dbea}
+.ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:14px;font-size:17px;font-weight:900;text-decoration:none;border:0}
+.btn.or{background:linear-gradient(180deg,var(--or2),var(--or));color:#2a1100;box-shadow:0 6px 0 #b34c05}
+.btn.ghost{background:rgba(255,255,255,.08);color:var(--ink);border:1px solid var(--line)}
+.btn small{font-weight:700;font-size:13px;opacity:.85}
+.soon{cursor:default}
+.crew{display:flex;justify-content:center;align-items:flex-end;margin-top:26px;width:min(100%,640px)}
+.crew img{width:25%;height:auto;margin-inline:-3%;filter:drop-shadow(0 12px 18px rgba(0,0,0,.5))}
+.crew img:nth-child(2),.crew img:nth-child(3){position:relative;z-index:1;transform:translateY(4%)}
+.pad{height:38px;width:min(90%,560px);margin-top:-30px;border-radius:50%;background:radial-gradient(closest-side,rgba(34,214,206,.45),rgba(34,214,206,0))}
+
+/* trailer */
+.trailer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+.frame{position:relative;aspect-ratio:9/16;max-width:320px;width:100%;margin-inline:auto;border-radius:34px;overflow:hidden;border:8px solid #050811;box-shadow:0 0 0 2px #2a3352,0 30px 60px rgba(0,0,0,.5)}
+.frame img{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:10px;background:rgba(5,8,17,.45);text-align:center}
+.play span{width:76px;height:76px;border-radius:50%;background:var(--or);display:grid;place-items:center}
+.play span::before{content:"";border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #fff;margin-left:6px}
+.play b{font-family:Cairo,sans-serif;font-size:17px}
+@media(max-width:760px){.trailer{grid-template-columns:minmax(0,1fr)}}
+
+/* features */
+.band{background:var(--bg2)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.card p{color:var(--dim);margin-top:6px;font-size:15.5px}
+.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:12px;background:rgba(255,116,20,.15);color:var(--or2)}
+.ico svg{width:26px;height:26px}
+.card:nth-child(even) .ico{background:rgba(34,214,206,.14);color:var(--tq)}
+@media(max-width:960px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.grid4{grid-template-columns:minmax(0,1fr)}}
+
+/* controls + screens */
+.play2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px;align-items:center}
+.steps{display:grid;gap:12px;margin-top:22px;padding:0;list-style:none}
+.steps li{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.steps b{font-family:Cairo,sans-serif;font-size:17px;display:block}
+.steps span{color:var(--dim);font-size:15px}
+.steps i{flex:none;width:36px;height:36px;border-radius:50%;background:var(--or);color:#2a1100;font:900 17px/36px Cairo,sans-serif;text-align:center;font-style:normal}
+.shots{position:relative}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 14px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail .frame{flex:0 0 min(62vw,250px);scroll-snap-align:center;border-width:6px;border-radius:28px;margin:0}
+.arws{display:flex;gap:10px;justify-content:center;margin-top:6px}
+.arw{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+@media(max-width:860px){.play2{grid-template-columns:minmax(0,1fr)}}
+
+/* characters */
+.chars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.ch{position:relative;border-radius:22px;padding:16px 10px 14px;text-align:center;background:radial-gradient(120% 70% at 50% 100%,rgba(255,116,20,.35),rgba(255,116,20,0) 60%),var(--card);border:1px solid var(--line)}
+.ch:nth-child(even){background:radial-gradient(120% 70% at 50% 100%,rgba(34,214,206,.3),rgba(34,214,206,0) 60%),var(--card)}
+.ch img{height:200px;width:auto;margin:0 auto;object-fit:contain}
+.ch h3{margin-top:8px;font-size:20px}
+.ch p{color:var(--dim);font-size:14px}
+.later{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:18px;color:var(--dim);font-size:15px}
+.later div{display:flex;gap:6px}
+.later img{height:58px;width:auto;opacity:.9}
+@media(max-width:760px){.chars{grid-template-columns:repeat(2,minmax(0,1fr))}.ch img{height:170px}}
+
+/* pickups */
+.pus{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.pu{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
+.pu img{width:64px;height:64px;flex:none}
+.pu p{color:var(--dim);font-size:14.5px;margin-top:2px}
+@media(max-width:960px){.pus{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pus{grid-template-columns:minmax(0,1fr)}}
+
+/* arenas */
+.arenas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.ar{border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.ar img{aspect-ratio:9/10;width:100%;object-fit:cover}
+.ar div{padding:12px 14px}
+.ar p{color:var(--dim);font-size:14px}
+@media(max-width:860px){.arenas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* follow */
+.follow{text-align:center;background:linear-gradient(180deg,var(--bg2),#1a1030);border-block:1px solid var(--line)}
+.follow .lead{margin-inline:auto}
+.mail{display:inline-block;margin-top:18px;font-family:Cairo,sans-serif;font-size:18px;direction:ltr}
+
+/* faq */
+.faq{max-width:800px;margin-top:24px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px}
+summary{cursor:pointer;padding:16px 18px;font-family:Cairo,sans-serif;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--or2);font-size:22px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{padding:0 18px 16px;color:var(--dim)}
+
+/* footer */
+footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#080c19}
+footer .wrap{display:grid;gap:14px;justify-items:center;text-align:center}
+footer img{height:54px;width:auto}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px}
+.links a{color:var(--ink);text-decoration:none;font-weight:700}
+footer small{color:var(--dim)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<div class="wrap">
-<header><a class="logo" href="/" style="text-decoration:none">RADDA</a></header>
-<section lang="ar" dir="rtl">
-<h2>ردَّة</h2>
-<p>لعبة سيارات وكرة 2 ضد 2 على iPhone.</p>
-<p><a href="/terms/#ar" style="color:#22D6CE">شروط الاستخدام</a> · <a href="/privacy/#ar" style="color:#22D6CE">سياسة الخصوصية</a></p>
-<p>الدعم: <a href="mailto:support@radda.app" style="color:#22D6CE">support@radda.app</a></p>
+<header>
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="RADDA"><img src="assets/img/icon.webp" alt=""><img class="wm" data-logo src="assets/img/logo-ar.webp" alt="ردَّة"></a>
+  <nav class="nav">
+   <a href="#play" data-t="nav1">طريقة اللعب</a>
+   <a href="#chars" data-t="nav2">الشخصيات</a>
+   <a href="#arenas" data-t="nav3">الملاعب</a>
+   <a href="#faq" data-t="nav4">الأسئلة</a>
+  </nav>
+  <button class="lang" id="lang" type="button">English</button>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div class="logo"><img class="glow" data-glow src="assets/img/glow-ar.webp" alt=""><img class="main" data-logo src="assets/img/logo-ar.webp" alt="ردَّة RADDA"></div>
+  <h1 data-t="h1">كرة قدم 2 ضد 2 بالسيارات فوق الأسطح</h1>
+  <p class="lead" data-t="hlead">ادفع الكرة بسيارتك، صدّ عن مرماك، وسجّل في مرمى الخصم مع زميلك. مباريات سريعة على سطح عمارة في نص المدينة.</p>
+  <div class="ctas">
+   <span class="btn or soon" aria-disabled="true"><span data-t="cta1">قريبًا على App Store</span></span>
+   <a class="btn ghost" href="#trailer" data-t="cta2">شاهد الإعلان</a>
+  </div>
+  <div class="crew">
+   <img src="assets/img/char-witch.webp" alt="" loading="eager">
+   <img src="assets/img/char-engineer.webp" alt="" loading="eager">
+   <img src="assets/img/char-warrior.webp" alt="" loading="eager">
+   <img src="assets/img/char-navigator.webp" alt="" loading="eager">
+  </div>
+  <div class="pad"></div>
+ </div>
 </section>
-<section lang="en" dir="ltr">
-<h2>RADDA</h2>
-<p>A 2v2 kart ball game for iPhone.</p>
-<p><a href="/terms/#en" style="color:#22D6CE">Terms of Service</a> · <a href="/privacy/#en" style="color:#22D6CE">Privacy Policy</a></p>
-<p>Support: <a href="mailto:support@radda.app" style="color:#22D6CE">support@radda.app</a></p>
+
+<section id="trailer">
+ <div class="wrap trailer">
+  <div>
+   <h2 data-t="trH">ملعب فوق السحاب</h2>
+   <p class="lead" data-t="trP">فريقين، كل فريق لاعبين، وأربع جهات مفتوحة. كل جهة مرمى، وأي كرة تعدّي خط فريقك تنحسب للخصم. أول فريق يوصل للنقاط يكسب.</p>
+   <p class="note" data-t="trN">مكان الإعلان الرسمي. يتركّب هنا أول ما يجهز.</p>
+  </div>
+  <div class="frame"><img src="assets/img/trailer-poster.webp" alt="" loading="lazy"><div class="play"><span></span><b data-t="trB">الإعلان قريبًا</b></div></div>
+ </div>
 </section>
-</div>
+
+<section class="band">
+ <div class="wrap">
+  <h2 data-t="ftH">ليش ردَّة؟</h2>
+  <div class="grid4">
+   <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M10 20c0-3 3-5 6-5s6 2 6 5"/></svg></div><h3 data-t="f1h">2 ضد 2</h3><p data-t="f1p">العب مع صديقك، أو نلقى لك زميل ونواجه فريق ثاني.</p></div>
+   <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></div><h3 data-t="f2h">مباراة في 3 دقايق</h3><p data-t="f2p">مباريات قصيرة وسريعة، تنلعب في أي وقت وأي مكان.</p></div>
+   <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3 data-t="f3h">مكافآت تقلب المباراة</h3><p data-t="f3p">ثلج، برق، درع، وصدام كبير. التقطها قبل خصمك.</p></div>
+   <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><path d="M3 3l18 18"/></svg></div><h3 data-t="f4h">تدريب بدون إنترنت</h3><p data-t="f4p">العب ضد الكمبيوتر حتى لو ما عندك اتصال.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="play">
+ <div class="wrap play2">
+  <div>
+   <h2 data-t="plH">إصبع واحد يكفي</h2>
+   <ol class="steps">
+    <li><i>1</i><div><b data-t="s1b">اسحب سيارتك</b><span data-t="s1s">تتحرك يمين ويسار على خط مرماك، والصدّ تلقائي.</span></div></li>
+    <li><i>2</i><div><b data-t="s2b">انقر على سيارتك</b><span data-t="s2s">ضربة قوية ترجّع الكرة بسرعة لمرمى الخصم.</span></div></li>
+    <li><i>3</i><div><b data-t="s3b">اسحب بسرعة</b><span data-t="s3s">اندفاع خاطف يوصلك للكرة قبل المدافع.</span></div></li>
+   </ol>
+  </div>
+  <div class="shots">
+   <div class="rail" id="rail" tabindex="0" aria-label="صور اللعب">
+    <div class="frame"><img src="assets/img/screen-1.webp" alt="" loading="lazy"></div>
+    <div class="frame"><img src="assets/img/screen-2.webp" alt="" loading="lazy"></div>
+    <div class="frame"><img src="assets/img/screen-3.webp" alt="" loading="lazy"></div>
+    <div class="frame"><img src="assets/img/screen-6.webp" alt="" loading="lazy"></div>
+   </div>
+   <div class="arws"><button class="arw" type="button" id="prev" aria-label="السابق">‹</button><button class="arw" type="button" id="next" aria-label="التالي">›</button></div>
+   <p class="note" style="text-align:center" data-t="shN">صور من مرحلة التصميم، والشكل النهائي ممكن يختلف.</p>
+  </div>
+ </div>
+</section>
+
+<section id="chars" class="band">
+ <div class="wrap">
+  <h2 data-t="chH">اختر شخصيتك</h2>
+  <p class="lead" data-t="chP">كل شخصية تركب أي سيارة. أربع شخصيات مع الإطلاق، والباقي جاي.</p>
+  <div class="chars">
+   <div class="ch"><img src="assets/img/char-engineer.webp" alt="" loading="lazy"><h3 data-t="c1">المهندس</h3></div>
+   <div class="ch"><img src="assets/img/char-witch.webp" alt="" loading="lazy"><h3 data-t="c2">الساحرة</h3></div>
+   <div class="ch"><img src="assets/img/char-warrior.webp" alt="" loading="lazy"><h3 data-t="c3">المحارب</h3></div>
+   <div class="ch"><img src="assets/img/char-navigator.webp" alt="" loading="lazy"><h3 data-t="c4">الملّاح</h3></div>
+  </div>
+  <div class="later"><b data-t="soon">قريبًا</b><div><img src="assets/img/soon-diver.webp" alt="" loading="lazy"><img src="assets/img/soon-courier.webp" alt="" loading="lazy"><img src="assets/img/soon-lion.webp" alt="" loading="lazy"><img src="assets/img/soon-kestrel.webp" alt="" loading="lazy"></div></div>
+ </div>
+</section>
+
+<section id="pickups">
+ <div class="wrap">
+  <h2 data-t="puH">المكافآت</h2>
+  <p class="lead" data-t="puP">تطلع في مكان عشوائي من الملعب. اللي يوصلها أول يستفيد منها.</p>
+  <div class="pus">
+   <div class="pu"><img src="assets/img/pu-ice.webp" alt=""><div><h3 data-t="p1h">ثلج</h3><p data-t="p1p">يجمّد سيارة الخصم في قالب ثلج.</p></div></div>
+   <div class="pu"><img src="assets/img/pu-bolt.webp" alt=""><div><h3 data-t="p2h">برق</h3><p data-t="p2p">يطيّر شحنة ضربة الخصم ويبطّئه.</p></div></div>
+   <div class="pu"><img src="assets/img/pu-shield.webp" alt=""><div><h3 data-t="p3h">درع</h3><p data-t="p3p">جدار زجاج يحمي مرماك.</p></div></div>
+   <div class="pu"><img src="assets/img/pu-bumper.webp" alt=""><div><h3 data-t="p4h">صدام كبير</h3><p data-t="p4p">صدامك يكبر مرة ونص.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="arenas" class="band">
+ <div class="wrap">
+  <h2 data-t="arH">الملاعب</h2>
+  <p class="lead" data-t="arP">كل ملعب على سطح، وكل سطح له جوّه.</p>
+  <div class="arenas">
+   <div class="ar"><img src="assets/img/arena-1.webp" alt="" loading="lazy"><div><h3 data-t="a1">سطح جدة</h3></div></div>
+   <div class="ar"><img src="assets/img/arena-2.webp" alt="" loading="lazy"><div><h3 data-t="a2">صحراء الغروب</h3></div></div>
+   <div class="ar"><img src="assets/img/arena-3.webp" alt="" loading="lazy"><div><h3 data-t="a3">كورنيش البحر</h3></div></div>
+   <div class="ar"><img src="assets/img/arena-6.webp" alt="" loading="lazy"><div><h3 data-t="a4">مدينة الحلاوة</h3></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="follow">
+ <div class="wrap">
+  <h2 data-t="foH">تواصل معنا</h2>
+  <p class="lead" data-t="foP">عندك سؤال أو اقتراح؟ راسلنا وبنرد عليك.</p>
+  <a class="mail" href="mailto:support@radda.app">support@radda.app</a>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="wrap">
+  <h2 data-t="fqH">أسئلة شائعة</h2>
+  <div class="faq">
+   <details><summary data-t="q1">متى تنزل اللعبة؟</summary><p data-t="a1x">قريبًا على App Store.</p></details>
+   <details><summary data-t="q2">على أي أجهزة؟</summary><p data-t="a2x">على iPhone أولًا.</p></details>
+   <details><summary data-t="q3">أقدر ألعب بدون إنترنت؟</summary><p data-t="a3x">إيه، التدريب ضد الكمبيوتر يشتغل بدون اتصال. اللعب مع الناس يحتاج إنترنت.</p></details>
+   <details><summary data-t="q4">تناسب الأطفال؟</summary><p data-t="a4x">من 8 سنوات وفوق تنفتح كل الأطوار. من 5 إلى 7 سنوات اللعب ضد الكمبيوتر بس. وأقل من 13 سنة يحتاج موافقة ولي الأمر.</p></details>
+   <details><summary data-t="q5">كيف أتواصل معكم؟</summary><p><span data-t="a5x">راسلنا على</span> <a href="mailto:support@radda.app">support@radda.app</a></p></details>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <img data-logo src="assets/img/logo-ar.webp" alt="ردَّة RADDA" loading="lazy">
+  <div class="links">
+   <a href="https://radda.app/terms/#ar" data-href-en="https://radda.app/terms/#en" data-t="l1">شروط الاستخدام</a>
+   <a href="https://radda.app/privacy/#ar" data-href-en="https://radda.app/privacy/#en" data-t="l2">سياسة الخصوصية</a>
+   <a href="mailto:support@radda.app" data-t="l3">الدعم</a>
+  </div>
+  <small data-t="pub">مطوّر لعبة ردَّة · الرياض، السعودية</small>
+  <small>© 2026 RADDA · support@radda.app</small>
+ </div>
+</footer>
+
+<script>
+{
+const EN={nav1:"How to play",nav2:"Characters",nav3:"Arenas",nav4:"FAQ",
+h1:"2v2 rooftop football with karts",hlead:"Push the ball with your kart, guard your goal and score with your teammate. Fast matches on a rooftop above the city.",
+cta1:"Coming soon to the App Store",cta2:"Watch the trailer",
+trH:"A pitch above the clouds",trP:"Two teams of two, four open sides. Every side is a goal, and any ball that crosses your line counts for the other team. First team to the target score wins.",trN:"The official trailer goes here once it is ready.",trB:"Trailer coming soon",
+ftH:"Why RADDA?",f1h:"2v2",f1p:"Team up with a friend, or we find you a teammate to face another team.",f2h:"3-minute matches",f2p:"Short, fast matches you can play anytime, anywhere.",f3h:"Power-ups that flip the match",f3p:"Ice, Lightning, Shield and Big Bumper. Grab them before your rival.",f4h:"Offline practice",f4p:"Play against the computer even with no connection.",
+plH:"One finger is enough",s1b:"Drag your kart",s1s:"Slide left and right along your goal line. Blocking is automatic.",s2b:"Tap your kart",s2s:"A power kick that fires the ball back at the other goal.",s3b:"Flick fast",s3s:"A quick dash that gets you to the ball before the defender.",shN:"Images from the design stage. The final look may differ.",
+chH:"Pick your character",chP:"Every character rides any kart. Four at launch, more on the way.",c1:"Engineer",c2:"Witch",c3:"Warrior",c4:"Navigator",soon:"Coming soon",
+puH:"Power-ups",puP:"They appear at a random spot on the pitch. Whoever reaches one first gets it.",p1h:"Ice",p1p:"Freezes an opponent's kart in a block of ice.",p2h:"Lightning",p2p:"Drains the opponent's kick charge and slows them down.",p3h:"Shield",p3p:"A glass wall that guards your goal.",p4h:"Big Bumper",p4p:"Your bumper grows 1.5 times.",
+arH:"Arenas",arP:"Every arena is a rooftop, and every rooftop has its own mood.",a1:"Jeddah Roof",a2:"Desert Sunset",a3:"Corniche",a4:"Candy Town",
+foH:"Contact us",foP:"Got a question or an idea? Email us and we will get back to you.",
+fqH:"FAQ",q1:"When does the game come out?",a1x:"Soon on the App Store.",q2:"Which devices?",a2x:"iPhone first.",q3:"Can I play offline?",a3x:"Yes, practice against the computer works without a connection. Playing with other people needs the internet.",q4:"Is it suitable for kids?",a4x:"Ages 8 and up get every mode. Ages 5 to 7 play against the computer only. Under 13 needs a parent's confirmation.",q5:"How do I contact you?",a5x:"Email us at",
+l1:"Terms of Service",l2:"Privacy Policy",l3:"Support",pub:"RADDA game developer · Riyadh, Saudi Arabia",railL:"Gameplay images"};
+const AR={},nodes=[...document.querySelectorAll("[data-t]")];
+nodes.forEach(n=>AR[n.dataset.t]=n.textContent);
+const railEl=document.getElementById("rail"),arL=railEl.getAttribute("aria-label");
+const links=[...document.querySelectorAll("[data-href-en]")];links.forEach(a=>a.dataset.hrefAr=a.getAttribute("href"));
+const btn=document.getElementById("lang");
+function set(l){
+ const en=l==="en",d=en?EN:AR,h=document.documentElement;
+ h.lang=en?"en":"ar";h.dir=en?"ltr":"rtl";
+ nodes.forEach(n=>{const v=d[n.dataset.t];if(v!=null)n.textContent=v});
+ document.querySelectorAll("[data-logo]").forEach(i=>i.src="assets/img/logo-"+(en?"en":"ar")+".webp");
+ document.querySelectorAll("[data-glow]").forEach(i=>i.src="assets/img/glow-"+(en?"en":"ar")+".webp");
+ links.forEach(a=>a.href=en?a.dataset.hrefEn:a.dataset.hrefAr);
+ railEl.setAttribute("aria-label",en?EN.railL:arL);
+ btn.textContent=en?"العربية":"English";
+ document.title=en?"RADDA ردَّة":"ردَّة RADDA";
+ try{localStorage.setItem("radda-lang",l)}catch(e){}
+}
+let start="ar";
+try{const q=new URLSearchParams(location.search).get("lang");start=q||localStorage.getItem("radda-lang")||((navigator.language||"").startsWith("ar")?"ar":"en")}catch(e){}
+if(start==="en")set("en");
+btn.addEventListener("click",()=>set(document.documentElement.lang==="en"?"ar":"en"));
+const step=()=>railEl.querySelector(".frame").offsetWidth+16;
+const go=k=>{const rtl=getComputedStyle(railEl).direction==="rtl";railEl.scrollBy({left:(rtl?-1:1)*k*step(),behavior:"smooth"})};
+document.getElementById("next").addEventListener("click",()=>go(1));
+document.getElementById("prev").addEventListener("click",()=>go(-1));
+railEl.addEventListener("keydown",e=>{if(e.key==="ArrowRight")go(getComputedStyle(railEl).direction==="rtl"?-1:1);if(e.key==="ArrowLeft")go(getComputedStyle(railEl).direction==="rtl"?1:-1)});
+}
+</script>
 </body>
 </html>
