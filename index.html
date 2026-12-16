@@ -178,7 +178,7 @@ footer small{color:var(--dim)}
   <p class="lead" data-t="hlead">ادفع الكرة بسيارتك، صدّ عن مرماك، وسجّل في مرمى الخصم مع زميلك. مباريات سريعة على سطح عمارة في نص المدينة.</p>
   <div class="ctas">
    <span class="btn or soon" aria-disabled="true"><span data-t="cta1">قريبًا على App Store</span></span>
-   <a class="btn ghost" href="#trailer" data-t="cta2">شاهد الإعلان</a>
+   <!-- <a class="btn ghost" href="#trailer" data-t="cta2">شاهد الإعلان</a> -->
   </div>
   <div class="crew">
    <img src="assets/img/char-witch.webp" alt="" loading="eager">
@@ -195,7 +195,7 @@ footer small{color:var(--dim)}
   <div>
    <h2 data-t="trH">ملعب فوق السحاب</h2>
    <p class="lead" data-t="trP">فريقين، كل فريق لاعبين، وأربع جهات مفتوحة. كل جهة مرمى، وأي كرة تعدّي خط فريقك تنحسب للخصم. أول فريق يوصل للنقاط يكسب.</p>
-   <p class="note" data-t="trN">مكان الإعلان الرسمي. يتركّب هنا أول ما يجهز.</p>
+   <!-- <p class="note" data-t="trN">مكان الإعلان الرسمي. يتركّب هنا أول ما يجهز.</p> -->
   </div>
   <div class="frame"><img src="assets/img/trailer-poster.webp" alt="" loading="lazy"><div class="play"><span></span><b data-t="trB">الإعلان قريبًا</b></div></div>
  </div>
@@ -225,10 +225,10 @@ footer small{color:var(--dim)}
   </div>
   <div class="shots">
    <div class="rail" id="rail" tabindex="0" aria-label="صور اللعب">
-    <div class="frame"><img src="assets/img/screen-1.webp" alt="" loading="lazy"></div>
-    <div class="frame"><img src="assets/img/screen-2.webp" alt="" loading="lazy"></div>
-    <div class="frame"><img src="assets/img/screen-3.webp" alt="" loading="lazy"></div>
-    <div class="frame"><img src="assets/img/screen-6.webp" alt="" loading="lazy"></div>
+    <div class="frame"><img src="assets/img/screen-1.webp?v=2" data-shot="1" alt="" loading="lazy"></div>
+    <div class="frame"><img src="assets/img/screen-2.webp?v=2" data-shot="2" alt="" loading="lazy"></div>
+    <div class="frame"><img src="assets/img/screen-3.webp?v=2" data-shot="3" alt="" loading="lazy"></div>
+    <div class="frame"><img src="assets/img/screen-6.webp?v=2" data-shot="6" alt="" loading="lazy"></div>
    </div>
    <div class="arws"><button class="arw" type="button" id="prev" aria-label="السابق">‹</button><button class="arw" type="button" id="next" aria-label="التالي">›</button></div>
    <p class="note" style="text-align:center" data-t="shN">صور من مرحلة التصميم، والشكل النهائي ممكن يختلف.</p>
@@ -337,6 +337,7 @@ function set(l){
  document.querySelectorAll("[data-logo]").forEach(i=>i.src="assets/img/logo-"+(en?"en":"ar")+".webp");
  document.querySelectorAll("[data-logo]").forEach(i=>i.alt=en?"RADDA":"ردَّة RADDA");
  const L={prev:["السابق","Previous"],next:["التالي","Next"]};for(const k in L){const e=document.getElementById(k);if(e)e.setAttribute("aria-label",L[k][en?1:0])}
+ document.querySelectorAll("[data-shot]").forEach(i=>i.src="assets/img/screen-"+i.dataset.shot+(en?"-en":"")+".webp?v=2");
  document.querySelectorAll("[data-glow]").forEach(i=>i.src="assets/img/glow-"+(en?"en":"ar")+".webp");
  links.forEach(a=>a.href=en?a.dataset.hrefEn:a.dataset.hrefAr);
  railEl.setAttribute("aria-label",en?EN.railL:arL);
