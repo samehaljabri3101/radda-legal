@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ردَّة RADDA</title>
-<meta name="claude:search" content="A draft marketing home page for RADDA, a 2v2 rooftop kart football mobile game. Visitors switch between Arabic and English, see the characters, arenas and power-ups, and read a short FAQ. Dark navy game look with orange and teal, like an official mobile game landing page.">
 <meta name="description" content="ردَّة: كرة قدم 2 ضد 2 بالسيارات فوق الأسطح. قريبًا على iPhone.">
 <link rel="canonical" href="https://radda.app/">
 <meta property="og:title" content="ردَّة RADDA">
@@ -336,6 +335,8 @@ function set(l){
  h.lang=en?"en":"ar";h.dir=en?"ltr":"rtl";
  nodes.forEach(n=>{const v=d[n.dataset.t];if(v!=null)n.textContent=v});
  document.querySelectorAll("[data-logo]").forEach(i=>i.src="assets/img/logo-"+(en?"en":"ar")+".webp");
+ document.querySelectorAll("[data-logo]").forEach(i=>i.alt=en?"RADDA":"ردَّة RADDA");
+ const L={prev:["السابق","Previous"],next:["التالي","Next"]};for(const k in L){const e=document.getElementById(k);if(e)e.setAttribute("aria-label",L[k][en?1:0])}
  document.querySelectorAll("[data-glow]").forEach(i=>i.src="assets/img/glow-"+(en?"en":"ar")+".webp");
  links.forEach(a=>a.href=en?a.dataset.hrefEn:a.dataset.hrefAr);
  railEl.setAttribute("aria-label",en?EN.railL:arL);
