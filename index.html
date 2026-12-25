@@ -354,6 +354,139 @@ h2{letter-spacing:-.01em;text-shadow:0 3px 0 rgba(0,0,0,.35)}
 @media(max-width:600px){.items>.it,.items.g5>.it{flex-basis:calc((100% - 12px)/2)}}
 @media(max-width:560px){.tabs{gap:6px}.tabs label{padding:7px 10px;font-size:14px}.tabs label img{width:20px;height:20px}.buy{flex-direction:column;align-items:center;gap:4px}.items.two>.it{flex-basis:100%}}
 
+/* v5.1 */
+.hero{padding-top:44px}
+@media(max-width:860px){.hero{padding-top:40px}.logo .glow{inset:-12% -16%}}
+.track,.chap,.tabs{scrollbar-width:none;-ms-overflow-style:none}
+.track::-webkit-scrollbar,.chap::-webkit-scrollbar,.tabs::-webkit-scrollbar{display:none}
+.track,.chap{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%)}
+.track{padding-inline:12px}.chap{padding-inline:12px}
+.it.sm h3 small{font-size:13px;color:var(--dim);font-weight:700}
+[dir=rtl] .gd img{transform:scaleX(-1)}
+.get{margin-bottom:6px}
+@media(max-width:560px){.get{font-size:13.5px;gap:6px}}
+.pcard .fine{font-size:12.5px;color:#b3a37a;margin-top:14px;line-height:1.6}
+@media(max-width:600px){.items:not(.two):not(.g5)>.it{flex-basis:calc((100% - 24px)/3);padding:10px 6px}.items:not(.two):not(.g5)>.it>img{height:72px}.items:not(.two):not(.g5) h3{font-size:14px}.items:not(.two):not(.g5) .rib{font-size:11px;padding-inline:6px;top:6px;inset-inline-end:6px}.items:not(.two):not(.g5) .pr{padding:2px 8px;font-size:13px}}
+@media(min-width:861px){#play{padding-top:40px}.how .phone{width:290px}.hero{padding-bottom:20px}}
+
+/* v5.2 mobile-first phone layout */
+.ml{display:none}.mbar{display:none}
+@media(max-width:600px){
+ body{font-size:15px;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+ section{padding:48px 0}
+ .wrap{padding:0 16px}
+ h2{font-size:clamp(26px,7.4vw,32px)}
+ .lead,.sub{font-size:15px;margin-top:8px}
+ .lang{height:44px;padding:0 16px}
+ /* centre every section head on phone */
+ section .wrap{text-align:center}
+ .tl,.fchips div,.faq,.goal2,.cl div,.wood,.world,.pcard>div:last-child{text-align:start}
+ .lead,.sub{margin-inline:auto}
+ /* hero */
+ .hero{padding:24px 0 16px}
+ .hero::before{opacity:.75}
+ .hero .wrap{gap:12px}
+ .logo,[lang=en] .logo{width:min(70vw,260px)}
+ h1{font-size:clamp(24px,6.6vw,28px);margin-top:12px}
+ .hero .lead{font-size:16px}
+ .hero .ctas{justify-content:center;margin-top:16px}
+ .hero .btn{min-height:52px}
+ .facts{flex-wrap:nowrap;gap:6px;margin-top:16px;justify-content:center}
+ .facts li{padding:4px 10px;font-size:13px;white-space:nowrap}
+ .crew{margin-top:8px}
+ /* sticky bottom bar */
+ .mbar{display:flex;transform:translateY(110%);transition:transform .25s;position:fixed;inset-inline:0;bottom:0;z-index:30;justify-content:center;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(11,16,32,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+ .mbar.on{transform:none}
+ .mbar .btn{width:100%;max-width:420px;justify-content:center;min-height:52px}
+ /* swipe rows */
+ .chars,.karts,.arenas,.golds,.items,.items.two,.items.g5{display:flex;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-16px;padding:4px 16px 8px;scroll-padding-inline:16px;scrollbar-width:none;justify-content:flex-start;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%)}
+ .chars::-webkit-scrollbar,.karts::-webkit-scrollbar,.arenas::-webkit-scrollbar,.golds::-webkit-scrollbar,.items::-webkit-scrollbar{display:none}
+ .chars>*,.karts>*,.arenas>*,.golds>*,.items>*{scroll-snap-align:start}
+ .chars>.ch{flex:0 0 40%}.ch img{height:150px}
+ .karts>.kt{flex:0 0 46%}.kt img{height:96px}
+ .arenas>.ar,.arenas>.ar.wide{flex:0 0 82%}.ar img,.ar.wide img{aspect-ratio:1200/440}
+ .golds>.gd{flex:0 0 86%}
+ .items>.it,.items:not(.two):not(.g5)>.it{flex:0 0 44%;padding:12px 8px}
+ .items.two>.it{flex:0 0 80%}
+ .items.g5>.it{flex:0 0 38%}
+ .items:not(.two):not(.g5)>.it>img{height:96px}
+ .items:not(.two):not(.g5) h3{font-size:15px}
+ .items .rib,.items:not(.two):not(.g5) .rib{font-size:13px;padding-inline:8px}
+ .pr{font-size:14px;min-height:32px}.pr small{font-size:13px}
+ .or{font-size:13px}
+ .chap>div{flex:0 0 132px}
+ .swipe{display:block;margin-top:4px}
+ /* how to play */
+ .how{gap:24px}
+ .how .phone{width:min(50vw,210px);border-radius:34px;padding:8px}
+ .how .phone img{border-radius:27px}
+ .moves{margin-top:16px;gap:8px}
+ .goal2{font-size:15px;padding:12px 14px}
+ /* why: icon + title only */
+ .grid4{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}
+ .grid4 .card{padding:14px;text-align:center}
+ .grid4 .card p{display:none}
+ .grid4 .ico{margin:0 auto 8px}
+ .grid4 h3{font-size:16px}
+ /* levels */
+ .lvmap{margin-top:16px;border-radius:20px}
+ .lvtag{font-size:13px;top:10px;inset-inline-start:10px}
+ .missions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}
+ .ms{padding:8px 12px;border-radius:999px;font-size:14px}
+ .ms i{display:none}
+ #road .center h3{font-size:17px}
+ .tiles,.tiles:first-of-type{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}
+ .tiles>:last-child:nth-child(odd){grid-column:auto}
+ .tl{flex-direction:column;align-items:center;text-align:center;gap:6px;padding:14px 10px}
+ .tl>img{width:44px;height:44px}
+ .tl h3{font-size:15px}
+ .tl .dl{display:none}.tl .ml{display:block;font-size:13.5px;margin-top:2px}
+ .wood{padding:10px 14px;gap:12px}.wood img{height:96px}.wood h3{font-size:18px}.wood p{font-size:14px}
+ .world{margin-top:8px;padding:12px}
+ .world b{font-size:16px}
+ /* seasons */
+ .snx{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}
+ .sn{padding:10px 4px;border-radius:16px}.sn img{height:36px}.sn b{font-size:13px;line-height:1.35;display:block}
+ .cur{gap:8px;margin-top:12px}
+ .scard>img.bg{min-height:180px}
+ .scard.lock>img.bg{min-height:150px;height:150px}
+ .scard.lock .ov{padding-top:16px}
+ .scard.lock .ov img{width:40px}
+ .scard.lock h3{font-size:18px}
+ /* season road + plus */
+ .track{margin-top:16px}
+ .pcard{margin-top:24px;padding:16px;gap:12px;border-radius:24px}
+ .pcard .art img{height:140px}.pcard .art img+img{height:120px}
+ .pcard h2{font-size:clamp(24px,6.6vw,28px)}
+ .ptag b{font-size:44px}
+ .perks{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+ .pk{padding:10px 6px;font-size:13.5px}.pk img{height:36px}
+ .pnotes{justify-content:center}.pnotes span{font-size:13px}
+ .get{justify-content:center;font-size:14px}
+ .pcard .fine{font-size:13px;text-align:center}
+ #plus .center[style]{margin-top:32px!important}
+ .gd div{padding:6px 12px 10px}.gd small{font-size:13px}
+ /* shop */
+ .shopui{padding:12px;border-radius:24px;margin-top:16px}
+ .tabs{justify-content:center}
+ .tabs label{min-height:44px;font-size:14px;padding:0 12px}
+ .trust,.trust:first-of-type{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .trust div{flex-direction:column;text-align:center;gap:6px;padding:10px 8px;font-size:13.5px}
+ .shopnote{font-size:13.5px}
+ /* friends */
+ .friends{gap:16px}
+ .fchips{gap:8px;margin-top:16px}.fchips div{font-size:15px;padding:10px 12px}
+ .vs{padding:12px 8px;border-radius:20px}.vs img{width:min(100%,130px)}
+ /* faq + footer */
+ summary{min-height:52px;align-items:center;font-size:16px}
+ details p{font-size:15px}
+ .links a{display:inline-flex;align-items:center;min-height:44px}
+ footer small{font-size:13px}
+ .soon .tag{font-size:13px}
+ .brand{min-height:44px}
+ .mail{display:inline-flex;align-items:center;min-height:44px}
+}
+
 </style>
 </head>
 <body>
@@ -407,7 +540,7 @@ h2{letter-spacing:-.01em;text-shadow:0 3px 0 rgba(0,0,0,.35)}
    </div>
    <p class="goal2" data-t="goal">أسقط الكرة من حافة خصمك تسجّل هدفًا. واحمِ حافتك مع زميلك!</p>
   </div>
-  <div class="phone"><img data-ld="jeddah" src="assets/img/ld-jeddah-ar.webp" alt="شاشة من اللعبة: ملعب سطح جدة" data-alt-en="Game screen: Jeddah Roof arena" loading="lazy"></div>
+  <div class="phone"><img src="assets/img/ph-play.webp" alt="أربع سيارات تلعب فوق سطح جدة" data-alt-en="Four karts playing on Jeddah Roof" loading="lazy"></div>
  </div>
 </section>
 <section class="band">
@@ -496,14 +629,12 @@ h2{letter-spacing:-.01em;text-shadow:0 3px 0 rgba(0,0,0,.35)}
   </div>
   <p class="shopnote" data-t="msP">نفّذ المهمة لتفوز وتفتح المرحلة التالية، واجمع حتى 3 نجوم.</p>
   <div class="tiles">
-   <div class="tl"><img src="assets/img/ic-heart.webp" alt="" loading="lazy"><div><h3 data-t="lf1h">أرواحك محدودة</h3><p data-t="lf1p">كل خسارة تأخذ روحًا، والأرواح تعود مع الوقت. أول المراحل بلا أرواح.</p></div></div>
-   <div class="tl"><img src="assets/img/ic-video.webp" alt="" loading="lazy"><div><h3 data-t="lf2h">فيديو قصير = روح</h3><p data-t="lf2p">انتهت أرواحك؟ شاهد فيديو قصيرًا إن أردت، وارجع للعب. لا إعلانات تقطع لعبك.</p></div></div>
-   <div class="tl plusln"><img src="assets/img/ic-crown.webp" alt="" loading="lazy"><div><h3 data-t="lf3h">مع Plus: أرواح بلا حدود</h3><p data-t="lf3p">العب كل المراحل بلا انتظار طوال الموسم.</p></div></div>
-  </div>
-  <div class="tiles">
-   <div class="tl"><img src="assets/img/ic-boss.webp" alt="" loading="lazy"><div><h3 data-t="bs1h">زعيم في آخر كل فصل</h3><p data-t="bs1p">أصعب مرحلة في الفصل. اهزمه وافتح الملعب التالي.</p></div></div>
-   <div class="tl"><img src="assets/img/ic-star.webp" alt="" loading="lazy"><div><h3 data-t="bs2h">عالق في مرحلة؟</h3><p data-t="bs2p">بعد عدة محاولات يظهر زر التخطي بالعملات أو الجواهر. إلا الزعيم!</p></div></div>
-   <div class="tl"><img src="assets/img/ic-chest.webp" alt="" loading="lazy"><div><h3 data-t="bs3h">عملات مع كل نجمة</h3><p data-t="bs3p">كل نجمة جديدة تجمعها تعطيك عملات، وفي آخر كل فصل صندوق.</p></div></div>
+   <div class="tl"><img src="assets/img/ic-heart.webp" alt="" loading="lazy"><div><h3 data-t="lf1h">أرواحك محدودة</h3><p class="dl" data-t="lf1p">كل خسارة تأخذ روحًا، والأرواح تعود مع الوقت. أول المراحل بلا أرواح.</p><p class="ml" data-t="lf1m">تعود مع الوقت</p></div></div>
+   <div class="tl"><img src="assets/img/ic-video.webp" alt="" loading="lazy"><div><h3 data-t="lf2h">فيديو قصير = روح</h3><p class="dl" data-t="lf2p">انتهت أرواحك؟ شاهد فيديو قصيرًا إن أردت، وارجع للعب. لا إعلانات تقطع لعبك.</p><p class="ml" data-t="lf2m">اختياري، بلا إعلانات تقطع لعبك</p></div></div>
+   <div class="tl plusln"><img src="assets/img/ic-crown.webp" alt="" loading="lazy"><div><h3 data-t="lf3h">أرواح بلا حدود مع Plus</h3><p class="dl" data-t="lf3p">العب كل المراحل بلا انتظار طوال الموسم.</p><p class="ml" data-t="lf3m">طوال الموسم</p></div></div>
+   <div class="tl"><img src="assets/img/ic-boss.webp" alt="" loading="lazy"><div><h3 data-t="bs1h">زعيم في آخر كل فصل</h3><p class="dl" data-t="bs1p">أصعب مرحلة في الفصل. اهزمه وافتح الملعب التالي.</p><p class="ml" data-t="bs1m">اهزمه وافتح الملعب التالي</p></div></div>
+   <div class="tl"><img src="assets/img/ic-star.webp" alt="" loading="lazy"><div><h3 data-t="bs2h">عالق في مرحلة؟</h3><p class="dl" data-t="bs2p">بعد عدة محاولات يظهر زر التخطي بالعملات أو الجواهر. إلا الزعيم!</p><p class="ml" data-t="bs2m">تخطَّها بالعملات أو الجواهر</p></div></div>
+   <div class="tl"><img src="assets/img/ic-chest.webp" alt="" loading="lazy"><div><h3 data-t="bs3h">عملات مع كل نجمة</h3><p class="dl" data-t="bs3p">كل نجمة جديدة تجمعها تعطيك عملات، وفي آخر كل فصل صندوق.</p><p class="ml" data-t="bs3m">وصندوق في آخر كل فصل</p></div></div>
   </div>
   <div class="wood"><img src="assets/img/ch-woodsman.webp" alt="" loading="lazy"><div><h3 data-t="wdH">اهزم الزعيم الأخير… واربح الحطّاب!</h3><p data-t="wdP">بطل لا تجده إلا في آخر الطريق.</p></div></div>
   <div class="world"><img src="assets/img/ic-globe.webp" alt="" loading="lazy"><div><b data-t="wlH">ملاعب جديدة حول العالم</b><span data-t="wlP">قريبًا. تابعنا!</span></div></div>
@@ -552,7 +683,7 @@ h2{letter-spacing:-.01em;text-shadow:0 3px 0 rgba(0,0,0,.35)}
   </div>
   <div class="center" style="margin-top:44px">
    <h2 data-t="plusH">لكل بطل نسخة ذهبية</h2>
-   <p class="sub" data-t="plusP">لبس ذهبي وسيارة ذهبية تلمع في الملعب… فقط مع Plus.</p>
+   <p class="sub" data-t="plusP">لبس ذهبي وسيارة ذهبية تلمع في الملعب… فقط مع Plus.</p>
   </div>
   <div class="golds">
    <div class="gd"><img src="assets/img/gd-engineer.webp" alt="" loading="lazy"><div><h3 data-t="c1">المهندس</h3><small data-t="gdN">عادي ثم ذهبي</small></div></div>
@@ -584,11 +715,11 @@ h2{letter-spacing:-.01em;text-shadow:0 3px 0 rgba(0,0,0,.35)}
     <div class="it"><img src="assets/img/kt2-engineer.webp" alt="" loading="lazy"><h3 data-t="it5">ألوان السيارات</h3><div class="sw"><i style="background:#ff7a2e"></i><i style="background:#22d6ce"></i><i style="background:#8a63ff"></i></div><div class="cl"><div><span data-t="lc2">اللون 2</span><span class="pr cp"><img src="assets/img/ic-coin.webp" alt="" loading="lazy"><b>1,000</b></span></div><div><span data-t="lc3">اللون 3</span><span class="pr cp"><img src="assets/img/ic-coin.webp" alt="" loading="lazy"><b>2,000</b></span></div><div><span data-t="lc4">اللون 4</span><span class="pr cp"><img src="assets/img/ic-coin.webp" alt="" loading="lazy"><b>3,500</b></span></div></div></div>
    </div><p class="shopnote" data-t="clN">أو افتح الألوان مجانًا بالفوز ببطلك أو سيارتك.</p></div>
    <div class="pane p3"><div class="items g5">
-    <div class="it sm"><img src="assets/img/ic-gp1.webp" alt="" loading="lazy"><h3>80</h3><div class="buy"><span class="pr"><b>3.99</b> <small data-t="cur">ر.س</small></span></div></div>
-    <div class="it sm"><img src="assets/img/ic-gp2.webp" alt="" loading="lazy"><h3>170</h3><div class="buy"><span class="pr"><b>7.99</b> <small data-t="cur">ر.س</small></span></div></div>
-    <div class="it sm"><span class="rib gd">+20</span><img src="assets/img/ic-gp3.webp" alt="" loading="lazy"><h3>360</h3><div class="buy"><span class="pr"><b>15.99</b> <small data-t="cur">ر.س</small></span></div></div>
-    <div class="it sm"><span class="rib gd">+100</span><img src="assets/img/ic-gp4.webp" alt="" loading="lazy"><h3>950</h3><div class="buy"><span class="pr"><b>39.99</b> <small data-t="cur">ر.س</small></span></div></div>
-    <div class="it sm"><span class="rib gd">+300</span><img src="assets/img/ic-gp5.webp" alt="" loading="lazy"><h3>2,000</h3><div class="buy"><span class="pr"><b>79.99</b> <small data-t="cur">ر.س</small></span></div></div>
+    <div class="it sm"><img src="assets/img/ic-gp1.webp" alt="" loading="lazy"><h3><bdi>80</bdi> <small data-t="gmW">جوهرة</small></h3><div class="buy"><span class="pr"><b>3.99</b> <small data-t="cur">ر.س</small></span></div></div>
+    <div class="it sm"><img src="assets/img/ic-gp2.webp" alt="" loading="lazy"><h3><bdi>170</bdi> <small data-t="gmW">جوهرة</small></h3><div class="buy"><span class="pr"><b>7.99</b> <small data-t="cur">ر.س</small></span></div></div>
+    <div class="it sm"><span class="rib gd" dir="ltr">+20</span><img src="assets/img/ic-gp3.webp" alt="" loading="lazy"><h3><bdi>360</bdi> <small data-t="gmW">جوهرة</small></h3><div class="buy"><span class="pr"><b>15.99</b> <small data-t="cur">ر.س</small></span></div></div>
+    <div class="it sm"><span class="rib gd" dir="ltr">+100</span><img src="assets/img/ic-gp4.webp" alt="" loading="lazy"><h3><bdi>950</bdi> <small data-t="gmW">جوهرة</small></h3><div class="buy"><span class="pr"><b>39.99</b> <small data-t="cur">ر.س</small></span></div></div>
+    <div class="it sm"><span class="rib gd" dir="ltr">+300</span><img src="assets/img/ic-gp5.webp" alt="" loading="lazy"><h3><bdi>2,000</bdi> <small data-t="gmW">جوهرة</small></h3><div class="buy"><span class="pr"><b>79.99</b> <small data-t="cur">ر.س</small></span></div></div>
    </div><p class="shopnote" data-t="gmN">وجواهر مجانية من طريق الموسم كل شهر.</p></div>
   </div>
   <div class="trust">
@@ -642,6 +773,7 @@ h2{letter-spacing:-.01em;text-shadow:0 3px 0 rgba(0,0,0,.35)}
  </div>
 </section>
 </main>
+<div class="mbar" aria-hidden="true"><span class="btn or"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.9-.8-3.1-.8c-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.4-1-2.4-3.6zM14.1 5.6c.6-.8 1.1-1.8 1-2.9-1 0-2.1.7-2.8 1.5-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.6 2.8-1.4z"/></svg><span data-t="cta1">قريبًا على App Store</span></span></div>
 
 <footer>
  <div class="wrap">
@@ -658,7 +790,7 @@ h2{letter-spacing:-.01em;text-shadow:0 3px 0 rgba(0,0,0,.35)}
 
 <script>
 {
-const EN={"nav1": "How to play", "nav2": "Characters", "nav6": "Karts", "nav9": "Levels", "nav4": "Seasons", "nav7": "Plus", "nav8": "Shop", "nav5": "FAQ", "h1": "Kart football on the rooftops!", "hlead": "2v2. Block it, blast it, and knock it off your rival's edge!", "cta1": "Coming soon to the App Store", "cta2": "iPhone first", "fc1": "characters", "fc5": "karts", "fc2": "arenas", "fc3": "levels", "plK": "How to play", "plH": "One finger. Three moves.", "m1": "Drag", "m1s": "Block the ball on your line", "m2": "Tap", "m2s": "Power kick!", "m3": "Flick", "m3s": "Lightning dash", "goal": "Drop the ball off their edge to score. Guard yours with your teammate!", "ftK": "Why RADDA?", "ftH": "Fast. Social. Fun.", "f1h": "2v2", "f1p": "Team up with a friend, or a teammate we find for you.", "f2h": "Quick matches", "f2p": "A match anytime, anywhere.", "f3h": "Power-ups that flip the game", "f3p": "Grab them first, or watch a video before the match and win one!", "f4h": "140 levels", "f4p": "A boss ends every chapter. Beat it to open the next arena.", "c1": "Engineer", "c2": "Witch", "c3": "Warrior", "c4": "Navigator", "c5": "Diver", "c6": "Courier", "c9": "Woodsman", "soon": "Coming soon", "chK": "Characters", "chH": "Pick your hero", "chP": "7 heroes at launch, more every season. Same power for all, only the look changes.", "k1": "Engineer's kart", "k2": "Witch's kart", "k3": "Warrior's kart", "k4": "Navigator's kart", "k5": "Diver's kart", "k6": "Courier's kart", "k7": "Woodsman's kart", "k8": "Saqr", "ktK": "Karts", "ktH": "Pick your kart", "ktP": "8 karts at launch, and any hero rides any kart.", "a1": "Jeddah Roof", "a1c": "Chapter 1", "a2": "Candy Town", "a2c": "Chapter 2", "a3": "Desert Sunset", "a3c": "Chapter 3", "a4": "Corniche", "a4c": "Chapter 4", "a5": "Winter Roof", "a5c": "Chapter 5", "a6": "Neon City", "a6c": "Chapter 6", "a7": "Hijazi Old Town", "a7c": "Chapter 7", "arK": "Arenas", "arH": "7 rooftop arenas", "arP": "Start on Jeddah Roof and open a new arena with every chapter.", "rK": "The level road", "rH": "140 levels. 7 arenas. 7 bosses.", "rP": "Play the computer, collect stars, and climb arena by arena.", "lvT": "Chapter 1 · Jeddah Roof", "msH": "Every level has a mission", "msE": "Example", "ms1": "Score before the clock runs out", "ms2": "Let in one goal at most", "ms3": "Come back from behind", "ms4": "Every power-up is Ice!", "msP": "Complete the mission to win and open the next level. Grab up to 3 stars.", "lf1h": "Lives are limited", "lf1p": "Each loss costs a life, and lives come back over time. The first levels need none.", "lf2h": "A short video = a life", "lf2p": "Out of lives? Watch a short video if you like and jump back in. No ads interrupt your game.", "lf3h": "With Plus: unlimited lives", "lf3p": "Play every level with no waiting, all season.", "bs1h": "A boss ends every chapter", "bs1p": "The toughest level of the chapter. Beat it to open the next arena.", "bs2h": "Stuck on a level?", "bs2p": "After a few tries, a skip button shows up for coins or gems. Not on bosses!", "bs3h": "Coins for every star", "bs3p": "Every new star pays coins, and every chapter ends with a chest.", "wdH": "Beat the final boss and win the Woodsman!", "wdP": "A hero you only find at the end of the road.", "wlH": "New arenas around the world", "wlP": "Coming soon. Stay tuned!", "snK": "Seasons", "snH": "A new season every month!", "snP": "It starts on the 2nd of every month, and brings it all new:", "sx1": "A new hero and kart", "sx2": "A new Season Road", "sx3": "New levels and a boss", "sx4": "A fresh leaderboard", "ssNow": "Current season", "ssNm": "The Warrior and Saqr", "ssNext": "Next month", "snL": "A new hero and a new kart", "lnF": "Free", "rf1": "Coins", "rf2": "Gems", "rf3": "A new colour", "rf4": "Season icon", "rf7": "End chest and season banner", "rg1": "Season hero and kart", "rg2": "A gold kart", "rg3": "A gold outfit", "rg4": "More gems", "rg5": "More coins", "rg6": "Gold chest", "rg7": "Season hero and kart in gold", "pk1": "Season hero and kart, instantly", "pk2": "The whole Plus row", "pk3": "Gold versions", "pk4": "100 gems, instantly", "pk5": "Unlimited lives", "pk6": "Gold avatar", "gdN": "Normal, then gold", "rdK": "Season Road", "rdH": "40 tiers of prizes", "rdP": "Play, earn points, climb the road. Every tier has a prize!", "rdSw": "Swipe to see the whole road", "rdS": "The Free row is for everyone. The Plus row is for Plus players.", "pcH": "Unlock the gold road!", "pcC": "SAR per season", "pn1": "No auto-renew", "pn2": "Buy anytime, get everything you passed", "pn3": "What you win stays yours", "hw1": "Open the shop", "hw2": "Pick Plus", "hw3": "Play in gold!", "prN": "Price shown for the Saudi store; other stores show their own currency. Under 13: with a parent's approval. The gold avatar stays while Plus is active.", "plusH": "Every hero has a gold version", "plusP": "A gold outfit and a gold kart that shine on the pitch. Only with Plus.", "shK": "Shop", "shH": "Every price up front. No surprises.", "shP": "See the full item and its price before you buy.", "tb1": "New", "tb2": "Colours", "tb3": "Gems", "rb15": "Every 15 days", "it1": "New hero", "cur": "SAR", "or": "or", "it2": "New kart", "it3": "Victory dance", "it4": "Hero colours", "lc2": "Colour 2", "lc3": "Colour 3", "lc4": "Colour 4", "it5": "Kart colours", "clN": "Or unlock colours for free by winning with that hero or kart.", "gmN": "Plus free gems from the Season Road every month.", "tr1": "No random boxes for sale", "tr2": "Buying never changes speed or power", "tr3": "Gold only comes with Plus", "tr4": "No ads interrupt your game. Videos are optional.", "shN": "Prices in SAR on the Saudi store.", "frK": "With friends", "frH": "Play with your friends!", "fr1": "Invite up to 3 friends and face off as two teams.", "fr2": "Fewer than four? The computer fills the seats.", "fr3": "Friendly matches. Trophies stay the same.", "q1": "When does the game come out?", "a1x": "Soon on the App Store.", "q2": "Which devices?", "a2x": "iPhone first.", "q7": "What if I run out of lives?", "a7x": "Wait a little for them to come back, or watch a short video. Normal matches never need lives. With Plus, lives are unlimited.", "q8": "Are there ads?", "a8x": "No ads interrupt your game. Videos are optional: watch one for a new life, or a prize before a match.", "q6": "Does Plus renew automatically?", "a6x": "No. Plus is for one season. If you want it next season, you buy it again.", "q3": "Can I play offline?", "a3x": "Yes, playing the computer works offline. Playing with others needs the internet.", "q4": "Is it good for kids?", "a4x": "Play from age 5. Players aged 5 to 12 play online after a parent's one-time approval in the game. There is no free text chat.", "q5": "Can I play with my friends?", "a5x": "Yes, add friends by player name, invite link or friend code, then open the Friends room and invite up to three of them.", "fqK": "Questions", "fqH": "FAQ", "coH": "Contact us", "coP": "A question? An idea? Email us!", "pub": "RADDA game developer · Riyadh, Saudi Arabia", "l1": "Terms of Service", "l2": "Privacy Policy", "l3": "Support"};
+const EN={"nav1": "How to play", "nav2": "Characters", "nav6": "Karts", "nav9": "Levels", "nav4": "Seasons", "nav7": "Plus", "nav8": "Shop", "nav5": "FAQ", "h1": "Kart football on the rooftops!", "hlead": "2v2. Block it, blast it, and knock it off your rival's edge!", "cta1": "Coming soon to the App Store", "cta2": "iPhone first", "fc1": "characters", "fc5": "karts", "fc2": "arenas", "fc3": "levels", "plK": "How to play", "plH": "One finger. Three moves.", "m1": "Drag", "m1s": "Block the ball on your line", "m2": "Tap", "m2s": "Power kick!", "m3": "Flick", "m3s": "Lightning dash", "goal": "Drop the ball off their edge to score. Guard yours with your teammate!", "ftK": "Why RADDA?", "ftH": "Fast. Social. Fun.", "f1h": "2v2", "f1p": "Team up with a friend, or a teammate we find for you.", "f2h": "Quick matches", "f2p": "A match anytime, anywhere.", "f3h": "Power-ups that flip the game", "f3p": "Grab them first, or watch a video before the match and win one!", "f4h": "140 levels", "f4p": "A boss ends every chapter. Beat it to open the next arena.", "c1": "Engineer", "c2": "Witch", "c3": "Warrior", "c4": "Navigator", "c5": "Diver", "c6": "Courier", "c9": "Woodsman", "soon": "Coming soon", "chK": "Characters", "chH": "Pick your hero", "chP": "7 heroes at launch, more every season. Same power for all, only the look changes.", "k1": "Engineer's kart", "k2": "Witch's kart", "k3": "Warrior's kart", "k4": "Navigator's kart", "k5": "Diver's kart", "k6": "Courier's kart", "k7": "Woodsman's kart", "k8": "Saqr", "ktK": "Karts", "ktH": "Pick your kart", "ktP": "8 karts at launch, and any hero rides any kart.", "a1": "Jeddah Roof", "a1c": "Chapter 1", "a2": "Candy Town", "a2c": "Chapter 2", "a3": "Desert Sunset", "a3c": "Chapter 3", "a4": "Corniche", "a4c": "Chapter 4", "a5": "Winter Roof", "a5c": "Chapter 5", "a6": "Neon City", "a6c": "Chapter 6", "a7": "Hijazi Old Town", "a7c": "Chapter 7", "arK": "Arenas", "arH": "7 rooftop arenas", "arP": "Start on Jeddah Roof and open a new arena with every chapter.", "rK": "The level road", "rH": "140 levels. 7 arenas. 7 bosses.", "rP": "Play the computer, collect stars, and climb arena by arena.", "lvT": "Chapter 1 · Jeddah Roof", "msH": "Every level has a mission", "msE": "Example", "ms1": "Score before the clock runs out", "ms2": "Let in one goal at most", "ms3": "Come back from behind", "ms4": "Every power-up is Ice!", "msP": "Complete the mission to win and open the next level. Grab up to 3 stars.", "lf1h": "Lives are limited", "lf1p": "Each loss costs a life, and lives come back over time. The first levels need none.", "lf1m": "They come back over time", "lf2h": "A short video = a life", "lf2p": "Out of lives? Watch a short video if you like and jump back in. No ads interrupt your game.", "lf2m": "Optional. No ads cut in", "lf3h": "Unlimited lives with Plus", "lf3p": "Play every level with no waiting, all season.", "lf3m": "All season long", "bs1h": "A boss ends every chapter", "bs1p": "The toughest level of the chapter. Beat it to open the next arena.", "bs1m": "Beat it, open the next arena", "bs2h": "Stuck on a level?", "bs2p": "After a few tries, a skip button shows up for coins or gems. Not on bosses!", "bs2m": "Skip it with coins or gems", "bs3h": "Coins for every star", "bs3p": "Every new star pays coins, and every chapter ends with a chest.", "bs3m": "And a chest every chapter", "wdH": "Beat the final boss and win the Woodsman!", "wdP": "A hero you only find at the end of the road.", "wlH": "New arenas around the world", "wlP": "Coming soon. Stay tuned!", "snK": "Seasons", "snH": "A new season every month!", "snP": "It starts on the 2nd of every month, and brings it all new:", "sx1": "A new hero and kart", "sx2": "A new Season Road", "sx3": "New levels and a boss", "sx4": "A fresh leaderboard", "ssNow": "Current season", "ssNm": "The Warrior and Saqr", "ssNext": "Next month", "snL": "A new hero and a new kart", "lnF": "Free", "rf1": "Coins", "rf2": "Gems", "rf3": "A new colour", "rf4": "Season icon", "rf7": "End chest and season banner", "rg1": "Season hero and kart", "rg2": "A gold kart", "rg3": "A gold outfit", "rg4": "More gems", "rg5": "More coins", "rg6": "Gold chest", "rg7": "Season hero and kart in gold", "pk1": "Season hero and kart, instantly", "pk2": "The whole Plus row", "pk3": "Gold versions", "pk4": "100 gems, instantly", "pk5": "Unlimited lives", "pk6": "Gold avatar", "gdN": "Normal, then gold", "rdK": "Season Road", "rdH": "40 tiers of prizes", "rdP": "Play, earn points, climb the road. Every tier has a prize!", "rdSw": "Swipe to see the whole road", "rdS": "The Free row is for everyone. The Plus row is for Plus players.", "pcH": "Unlock the gold road!", "pcC": "SAR per season", "pn1": "No auto-renew", "pn2": "Buy anytime, get everything you passed", "pn3": "What you win stays yours", "hw1": "Open the shop", "hw2": "Pick Plus", "hw3": "Play in gold!", "prN": "Price shown for the Saudi store; other stores show their own currency. Under 13: with a parent's approval. The gold avatar stays while Plus is active.", "plusH": "Every hero has a gold version", "plusP": "A gold outfit and a gold kart that shine on the pitch. Only with Plus.", "gmW": "gems", "shK": "Shop", "shH": "Every price up front. No surprises.", "shP": "See the full item and its price before you buy.", "tb1": "New", "tb2": "Colours", "tb3": "Gems", "rb15": "Every 15 days", "it1": "New hero", "cur": "SAR", "or": "or", "it2": "New kart", "it3": "Victory dance", "it4": "Hero colours", "lc2": "Colour 2", "lc3": "Colour 3", "lc4": "Colour 4", "it5": "Kart colours", "clN": "Or unlock colours for free by winning with that hero or kart.", "gmN": "Plus free gems from the Season Road every month.", "tr1": "No random boxes for sale", "tr2": "Buying never changes speed or power", "tr3": "Gold only comes with Plus", "tr4": "No ads interrupt your game. Videos are optional.", "shN": "Prices in SAR on the Saudi store.", "frK": "With friends", "frH": "Play with your friends!", "fr1": "Invite up to 3 friends and face off as two teams.", "fr2": "Fewer than four? The computer fills the seats.", "fr3": "Friendly matches. Trophies stay the same.", "q1": "When does the game come out?", "a1x": "Soon on the App Store.", "q2": "Which devices?", "a2x": "iPhone first.", "q7": "What if I run out of lives?", "a7x": "Wait a little for them to come back, or watch a short video. Normal matches never need lives. With Plus, lives are unlimited.", "q8": "Are there ads?", "a8x": "No ads interrupt your game. Videos are optional: watch one for a new life, or a prize before a match.", "q6": "Does Plus renew automatically?", "a6x": "No. Plus is for one season. If you want it next season, you buy it again.", "q3": "Can I play offline?", "a3x": "Yes, playing the computer works offline. Playing with others needs the internet.", "q4": "Is it good for kids?", "a4x": "Play from age 5. Players aged 5 to 12 play online after a parent's one-time approval in the game. There is no free text chat.", "q5": "Can I play with my friends?", "a5x": "Yes, add friends by player name, invite link or friend code, then open the Friends room and invite up to three of them.", "fqK": "Questions", "fqH": "FAQ", "coH": "Contact us", "coP": "A question? An idea? Email us!", "pub": "RADDA game developer · Riyadh, Saudi Arabia", "l1": "Terms of Service", "l2": "Privacy Policy", "l3": "Support"};
 const AR={},nodes=[...document.querySelectorAll("[data-t]")];
 nodes.forEach(n=>AR[n.dataset.t]=n.textContent);
 const links=[...document.querySelectorAll("[data-href-en]")];links.forEach(a=>a.dataset.hrefAr=a.getAttribute("href"));
@@ -684,6 +816,7 @@ try{const q=new URLSearchParams(location.search).get("lang");start=q||localStora
 if(start==="en")set("en");
 btn.addEventListener("click",()=>set(L==="en"?"ar":"en"));
 
+const mb=document.querySelector(".mbar"),hc=document.querySelector(".hero .ctas");if(mb&&hc&&"IntersectionObserver" in window){new IntersectionObserver(e=>mb.classList.toggle("on",!e[0].isIntersecting)).observe(hc)}
 }
 </script>
 </body>
