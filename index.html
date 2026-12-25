@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#0b1020">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="preload" as="image" href="assets/img/ld-jeddah-ar.webp">
+<link rel="preload" as="image" href="assets/img/ch-engineer.webp">
 <style>
 @font-face{font-family:Cairo;src:url(assets/fonts/Cairo-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
 @font-face{font-family:Cairo;src:url(assets/fonts/Cairo-Black.ttf) format("truetype");font-weight:900;font-display:swap}
@@ -73,14 +73,42 @@ h1{font-size:clamp(24px,4.6vw,38px);margin-top:18px}
  .hero{padding-top:24px}
  .hero .wrap{grid-template-columns:minmax(0,1fr);text-align:center;gap:34px}
  .logo{margin-inline:auto}.hero .lead{margin-inline:auto}.ctas,.facts{justify-content:center}
- .hero .phone{width:min(58vw,240px)}
+ .crew{max-width:460px;margin-inline:auto}
 }
 
+/* hero crew */
+.crew{display:flex;justify-content:center;align-items:flex-end;width:100%}
+.crew img{width:30%;height:auto;margin-inline:-6%;filter:drop-shadow(0 18px 24px rgba(0,0,0,.5))}
+.crew img:nth-child(odd){transform:scale(.88);transform-origin:bottom center}
+.crew img:nth-child(3){position:relative;z-index:2;width:34%}
+/* silhouettes */
+.soon{position:relative}
+.soon .tag{position:absolute;top:12px;inset-inline-start:12px;background:rgba(255,161,73,.16);color:var(--or2);border:1px solid rgba(255,161,73,.35);border-radius:999px;padding:0 10px;font-size:12.5px}
+.soon h3{color:var(--dim)}
+/* karts */
+.karts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.kt{border-radius:20px;padding:16px 10px 12px;text-align:center;background:radial-gradient(100% 70% at 50% 100%,rgba(34,214,206,.18),rgba(34,214,206,0) 65%),var(--card);border:1px solid var(--line)}
+.kt img{height:120px;width:auto;max-width:100%;margin:0 auto;object-fit:contain}
+.kt h3{margin-top:6px;font-size:16px}
+@media(max-width:860px){.karts{grid-template-columns:repeat(2,minmax(0,1fr))}.kt img{height:100px}}
+/* plus gold */
+.plus{background:radial-gradient(70% 60% at 50% 0%,rgba(246,196,83,.18),transparent),#14120d;border-block:1px solid rgba(246,196,83,.25)}
+.plus .kick{color:var(--gold)}
+.plus h2{color:#ffe7a8}
+.badge{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:6px 14px;border-radius:999px;background:linear-gradient(180deg,#f0d68c,#d9b45a);color:#2a1d00;font-weight:900;font-size:15px}
+.golds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
+.gd{background:#1d1a13;border:1px solid rgba(246,196,83,.28);border-radius:20px;overflow:hidden}
+.gd img{width:100%;height:auto}
+.gd div{display:flex;justify-content:space-between;gap:10px;padding:8px 16px 12px}
+.gd h3{font-size:16px;color:#ffe7a8}
+.gd small{color:#c9b98a;font-size:13.5px}
+@media(max-width:760px){.golds{grid-template-columns:minmax(0,1fr)}}
+.ss.lock img{transform:none!important}
+.ss.lock h3{color:var(--dim)}
 /* how to play */
 .how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 .steps{display:grid;gap:12px;margin-top:24px;padding:0;list-style:none}
-.steps li{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;cursor:pointer;transition:border-color .2s,background .2s}
-.steps li[aria-current=true]{border-color:var(--or);background:var(--card2)}
+.steps li{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
 .steps b{font-size:18px;display:block;font-weight:900}
 .steps span{color:var(--dim);font-size:15.5px}
 .steps i{flex:none;width:38px;height:38px;border-radius:50%;background:var(--or);color:#2a1100;font:900 18px/38px Cairo,sans-serif;text-align:center;font-style:normal}
@@ -170,6 +198,7 @@ footer small{color:var(--dim);font-size:13.5px}
   <nav class="nav">
    <a href="#play" data-t="nav1">طريقة اللعب</a>
    <a href="#chars" data-t="nav2">الشخصيات</a>
+   <a href="#karts" data-t="nav6">السيارات</a>
    <a href="#arenas" data-t="nav3">الملاعب</a>
    <a href="#seasons" data-t="nav4">المواسم</a>
    <a href="#faq" data-t="nav5">الأسئلة</a>
@@ -190,13 +219,13 @@ footer small{color:var(--dim);font-size:13.5px}
     <span class="pill" data-t="cta2">على iPhone أولًا</span>
    </div>
    <ul class="facts">
-    <li><b>15</b> <span data-t="fc1">شخصية</span></li>
+    <li><b>7</b> <span data-t="fc1">شخصيات</span></li>
+    <li><b>8</b> <span data-t="fc5">سيارات</span></li>
     <li><b>7</b> <span data-t="fc2">ملاعب</span></li>
     <li><b>140</b> <span data-t="fc3">مرحلة</span></li>
-    <li><b>2 × 2</b> <span data-t="fc4">أونلاين</span></li>
    </ul>
   </div>
-  <div class="phone"><img data-ld="jeddah" src="assets/img/ld-jeddah-ar.webp" alt="شاشة من اللعبة: ملعب سطح جدة" data-alt-en="Game screen: Jeddah Roof arena" fetchpriority="high"></div>
+  <div class="crew" aria-hidden="true"><img src="assets/img/ch-witch.webp" alt=""><img src="assets/img/ch-navigator.webp" alt=""><img src="assets/img/ch-engineer.webp" alt="" fetchpriority="high"><img src="assets/img/ch-diver.webp" alt=""><img src="assets/img/ch-warrior.webp" alt=""></div>
  </div>
 </section>
 
@@ -206,13 +235,13 @@ footer small{color:var(--dim);font-size:13.5px}
    <span class="kick" data-t="plK">طريقة اللعب</span>
    <h2 data-t="plH">إصبع واحد يكفي</h2>
    <ol class="steps" id="steps">
-    <li data-ld="candy" aria-current="true"><i>1</i><div><b data-t="s1b">اسحب سيارتك</b><span data-t="s1s">تتحرك يمينًا ويسارًا على خط مرماك لتصدّ الكرة.</span></div></li>
-    <li data-ld="jeddah"><i>2</i><div><b data-t="s2b">انقر على سيارتك</b><span data-t="s2s">ضربة قوية ترسل الكرة بسرعة نحو الخصم.</span></div></li>
-    <li data-ld="desert"><i>3</i><div><b data-t="s3b">اسحب بسرعة إلى الجانب</b><span data-t="s3s">اندفاعة خاطفة تصل بها إلى الكرة قبل غيرك.</span></div></li>
+    <li><i>1</i><div><b data-t="s1b">اسحب سيارتك</b><span data-t="s1s">تتحرك يمينًا ويسارًا على خط مرماك لتصدّ الكرة.</span></div></li>
+    <li><i>2</i><div><b data-t="s2b">انقر على سيارتك</b><span data-t="s2s">ضربة قوية ترسل الكرة بسرعة نحو الخصم.</span></div></li>
+    <li><i>3</i><div><b data-t="s3b">اسحب بسرعة إلى الجانب</b><span data-t="s3s">اندفاعة خاطفة تصل بها إلى الكرة قبل غيرك.</span></div></li>
    </ol>
    <p class="goal" data-t="goal">الهدف: إذا سقطت الكرة من حافة خصمك فهو هدف لفريقك، فاحمِ حافتك مع زميلك.</p>
   </div>
-  <div class="phone"><img id="howImg" src="assets/img/ld-candy-ar.webp" alt="" loading="lazy"></div>
+  <div class="phone"><img data-ld="jeddah" src="assets/img/ld-jeddah-ar.webp" alt="شاشة من اللعبة: ملعب سطح جدة" data-alt-en="Game screen: Jeddah Roof arena" loading="lazy"></div>
  </div>
 </section>
 
@@ -233,7 +262,7 @@ footer small{color:var(--dim);font-size:13.5px}
  <div class="wrap center">
   <span class="kick" data-t="chK">الشخصيات</span>
   <h2 data-t="chH">اختر شخصيتك</h2>
-  <p class="lead" data-t="chP">15 شخصية، لكل واحدة سيارتها وألوانها. كل الشخصيات بنفس الحجم والقوة، والفرق في الشكل فقط.</p>
+  <p class="lead" data-t="chP">سبع شخصيات مع الإطلاق، وشخصيات جديدة قادمة مع المواسم. كل الشخصيات بنفس الحجم والقوة، والفرق في الشكل فقط.</p>
   <div class="chars">
    <div class="ch"><img src="assets/img/ch-engineer.webp" alt="" loading="lazy"><h3 data-t="c1">المهندس</h3></div>
    <div class="ch"><img src="assets/img/ch-witch.webp" alt="" loading="lazy"><h3 data-t="c2">الساحرة</h3></div>
@@ -241,20 +270,54 @@ footer small{color:var(--dim);font-size:13.5px}
    <div class="ch"><img src="assets/img/ch-navigator.webp" alt="" loading="lazy"><h3 data-t="c4">الملّاح</h3></div>
    <div class="ch"><img src="assets/img/ch-diver.webp" alt="" loading="lazy"><h3 data-t="c5">الغوّاص</h3></div>
    <div class="ch"><img src="assets/img/ch-courier.webp" alt="" loading="lazy"><h3 data-t="c6">الساعي</h3></div>
-   <div class="ch"><img src="assets/img/ch-lion.webp" alt="" loading="lazy"><h3 data-t="c7">رجل الغابة</h3></div>
-   <div class="ch"><img src="assets/img/ch-kestrel.webp" alt="" loading="lazy"><h3 data-t="c8">الصقر</h3></div>
    <div class="ch"><img src="assets/img/ch-woodsman.webp" alt="" loading="lazy"><h3 data-t="c9">الحطّاب</h3></div>
-   <div class="ch"><img src="assets/img/ch-captain.webp" alt="" loading="lazy"><h3 data-t="c10">القبطانة</h3></div>
-   <div class="ch"><img src="assets/img/ch-musician.webp" alt="" loading="lazy"><h3 data-t="c11">العازف</h3></div>
-   <div class="ch"><img src="assets/img/ch-astronomer.webp" alt="" loading="lazy"><h3 data-t="c12">الفلكيّة</h3></div>
-   <div class="ch"><img src="assets/img/ch-firefighter.webp" alt="" loading="lazy"><h3 data-t="c13">رجل الإطفاء</h3></div>
-   <div class="ch"><img src="assets/img/ch-beekeeper.webp" alt="" loading="lazy"><h3 data-t="c14">النحّالة</h3></div>
-   <div class="ch"><img src="assets/img/ch-climber.webp" alt="" loading="lazy"><h3 data-t="c15">المتسلّق</h3></div>
+   <div class="ch soon"><span class="tag" data-t="soon">قريبًا</span><img src="assets/img/ch-sil-captain.webp" alt="" loading="lazy"><h3>?</h3></div>
+   <div class="ch soon"><span class="tag" data-t="soon">قريبًا</span><img src="assets/img/ch-sil-lion.webp" alt="" loading="lazy"><h3>?</h3></div>
+   <div class="ch soon"><span class="tag" data-t="soon">قريبًا</span><img src="assets/img/ch-sil-musician.webp" alt="" loading="lazy"><h3>?</h3></div>
+   <div class="ch soon"><span class="tag" data-t="soon">قريبًا</span><img src="assets/img/ch-sil-beekeeper.webp" alt="" loading="lazy"><h3>?</h3></div>
   </div>
  </div>
 </section>
 
-<section id="arenas" class="band">
+<section id="karts" class="band">
+ <div class="wrap center">
+  <span class="kick" data-t="ktK">السيارات</span>
+  <h2 data-t="ktH">اختر سيارتك</h2>
+  <p class="lead" data-t="ktP">ثماني سيارات مع الإطلاق، وأي شخصية تركب أي سيارة. وسيارات جديدة قادمة مع المواسم.</p>
+  <div class="karts">
+   <div class="kt"><img src="assets/img/kt2-engineer.webp" alt="" loading="lazy"><h3 data-t="k1">سيارة المهندس</h3></div>
+   <div class="kt"><img src="assets/img/kt2-witch.webp" alt="" loading="lazy"><h3 data-t="k2">سيارة الساحرة</h3></div>
+   <div class="kt"><img src="assets/img/kt2-warrior.webp" alt="" loading="lazy"><h3 data-t="k3">سيارة المحارب</h3></div>
+   <div class="kt"><img src="assets/img/kt2-navigator.webp" alt="" loading="lazy"><h3 data-t="k4">سيارة الملّاح</h3></div>
+   <div class="kt"><img src="assets/img/kt2-diver.webp" alt="" loading="lazy"><h3 data-t="k5">سيارة الغوّاص</h3></div>
+   <div class="kt"><img src="assets/img/kt2-courier.webp" alt="" loading="lazy"><h3 data-t="k6">سيارة الساعي</h3></div>
+   <div class="kt"><img src="assets/img/kt2-woodsman.webp" alt="" loading="lazy"><h3 data-t="k7">سيارة الحطّاب</h3></div>
+   <div class="kt"><img src="assets/img/kt2-saqr.webp" alt="" loading="lazy"><h3 data-t="k8">صقر</h3></div>
+   <div class="kt soon"><span class="tag" data-t="soon">قريبًا</span><img src="assets/img/kt2-sil-dune.webp" alt="" loading="lazy"><h3>?</h3></div>
+   <div class="kt soon"><span class="tag" data-t="soon">قريبًا</span><img src="assets/img/kt2-sil-frost.webp" alt="" loading="lazy"><h3>?</h3></div>
+   <div class="kt soon"><span class="tag" data-t="soon">قريبًا</span><img src="assets/img/kt2-sil-wave.webp" alt="" loading="lazy"><h3>?</h3></div>
+  </div>
+ </div>
+</section>
+
+<section id="plus" class="plus">
+ <div class="wrap center">
+  <span class="kick">Plus</span>
+  <h2 data-t="plusH">نسخة ذهبية لكل شخصية وكل سيارة</h2>
+  <p class="lead" data-t="plusP">لبس ذهبي لشخصيتك وسيارة ذهبية تلمع في الملعب. النسخ الذهبية تحصل عليها مع Plus.</p>
+  <span class="badge" data-t="plusB">ذهبي مع Plus</span>
+  <div class="golds">
+   <div class="gd"><img src="assets/img/gd-engineer.webp" alt="" loading="lazy"><div><h3 data-t="c1">المهندس</h3><small data-t="gdN">عادي ثم ذهبي</small></div></div>
+   <div class="gd"><img src="assets/img/gd-witch.webp" alt="" loading="lazy"><div><h3 data-t="c2">الساحرة</h3><small data-t="gdN">عادي ثم ذهبي</small></div></div>
+   <div class="gd"><img src="assets/img/gd-warrior.webp" alt="" loading="lazy"><div><h3 data-t="c3">المحارب</h3><small data-t="gdN">عادي ثم ذهبي</small></div></div>
+   <div class="gd"><img src="assets/img/gd-navigator.webp" alt="" loading="lazy"><div><h3 data-t="c4">الملّاح</h3><small data-t="gdN">عادي ثم ذهبي</small></div></div>
+   <div class="gd"><img src="assets/img/gd-diver.webp" alt="" loading="lazy"><div><h3 data-t="c5">الغوّاص</h3><small data-t="gdN">عادي ثم ذهبي</small></div></div>
+   <div class="gd"><img src="assets/img/gd-courier.webp" alt="" loading="lazy"><div><h3 data-t="c6">الساعي</h3><small data-t="gdN">عادي ثم ذهبي</small></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="arenas">
  <div class="wrap">
   <span class="kick" data-t="arK">الملاعب</span>
   <h2 data-t="arH">سبعة ملاعب فوق السطوح</h2>
@@ -278,11 +341,11 @@ footer small{color:var(--dim);font-size:13.5px}
   <p class="lead" data-t="snP">تقدّم في طريق الموسم واجمع مكافآته، وتنافس على لوحة الصدارة في بلدك وفي العالم.</p>
   <div class="seasons">
    <div class="ss"><img src="assets/img/bn-s_saqr.webp" alt="" loading="lazy"><div><b data-t="ss1">الموسم 1</b><h3 data-t="sk1">صقر</h3><p data-t="sc1">مع المحارب</p></div></div>
-   <div class="ss"><img src="assets/img/bn-s_dune.webp" alt="" loading="lazy"><div><b data-t="ss2">الموسم 2</b><h3 data-t="sk2">الكثيب</h3><p data-t="sc2">مع رجل الغابة</p></div></div>
-   <div class="ss"><img src="assets/img/bn-s_frost.webp" alt="" loading="lazy"><div><b data-t="ss3">الموسم 3</b><h3 data-t="sk3">الصقيع</h3><p data-t="sc3">مع الصقر</p></div></div>
-   <div class="ss"><img src="assets/img/bn-s_wave.webp" alt="" loading="lazy"><div><b data-t="ss4">الموسم 4</b><h3 data-t="sk4">الموجة</h3><p data-t="sc4">مع القبطانة</p></div></div>
-   <div class="ss"><img src="assets/img/bn-s_spark.webp" alt="" loading="lazy"><div><b data-t="ss5">الموسم 5</b><h3 data-t="sk5">الشرارة</h3><p data-t="sc5">مع العازف</p></div></div>
-   <div class="ss"><img src="assets/img/bn-s_comet.webp" alt="" loading="lazy"><div><b data-t="ss6">الموسم 6</b><h3 data-t="sk6">المذنّب</h3><p data-t="sc6">مع الفلكيّة</p></div></div>
+   <div class="ss lock"><img src="assets/img/bn-lock-dune.webp" alt="" loading="lazy"><div><b data-t="ss2">الموسم 2</b><h3 data-t="soon">قريبًا</h3><p data-t="snL">شخصية وسيارة جديدتان</p></div></div>
+   <div class="ss lock"><img src="assets/img/bn-lock-frost.webp" alt="" loading="lazy"><div><b data-t="ss3">الموسم 3</b><h3 data-t="soon">قريبًا</h3><p data-t="snL">شخصية وسيارة جديدتان</p></div></div>
+   <div class="ss lock"><img src="assets/img/bn-lock-wave.webp" alt="" loading="lazy"><div><b data-t="ss4">الموسم 4</b><h3 data-t="soon">قريبًا</h3><p data-t="snL">شخصية وسيارة جديدتان</p></div></div>
+   <div class="ss lock"><img src="assets/img/bn-lock-spark.webp" alt="" loading="lazy"><div><b data-t="ss5">الموسم 5</b><h3 data-t="soon">قريبًا</h3><p data-t="snL">شخصية وسيارة جديدتان</p></div></div>
+   <div class="ss lock"><img src="assets/img/bn-lock-comet.webp" alt="" loading="lazy"><div><b data-t="ss6">الموسم 6</b><h3 data-t="soon">قريبًا</h3><p data-t="snL">شخصية وسيارة جديدتان</p></div></div>
   </div>
   <p class="hint" data-t="snN">اسحب لترى كل المواسم.</p>
  </div>
@@ -315,7 +378,7 @@ footer small{color:var(--dim);font-size:13.5px}
    <details><summary data-t="q1">متى تصدر اللعبة؟</summary><p data-t="a1x">قريبًا على App Store.</p></details>
    <details><summary data-t="q2">على أي الأجهزة؟</summary><p data-t="a2x">على iPhone أولًا.</p></details>
    <details><summary data-t="q3">هل أستطيع اللعب دون إنترنت؟</summary><p data-t="a3x">نعم، اللعب ضد الكمبيوتر يعمل دون اتصال، واللعب مع الآخرين يحتاج إلى الإنترنت.</p></details>
-   <details><summary data-t="q4">هل تناسب الأطفال؟</summary><p data-t="a4x">اللعب دون اتصال من عمر 5 سنوات، واللعب عبر الإنترنت من عمر 8 سنوات. ومن هم دون 13 سنة يحتاجون إلى موافقة وليّ الأمر داخل اللعبة. ولا توجد دردشة نصية حرة.</p></details>
+   <details><summary data-t="q4">هل تناسب الأطفال؟</summary><p data-t="a4x">اللعب من عمر 5 سنوات. ومن عمر 5 إلى 12 سنة يلعبون عبر الإنترنت بعد موافقة وليّ الأمر مرة واحدة داخل اللعبة. ولا توجد دردشة نصية حرة.</p></details>
    <details><summary data-t="q5">هل أستطيع اللعب مع أصدقائي؟</summary><p data-t="a5x">نعم، افتح غرفة الأصدقاء وادعُ حتى ثلاثة منهم برمز الصديق.</p></details>
   </div>
  </div>
@@ -345,32 +408,31 @@ footer small{color:var(--dim);font-size:13.5px}
 
 <script>
 {
-const EN={nav1:"How to play",nav2:"Characters",nav3:"Arenas",nav4:"Seasons",nav5:"FAQ",
+const EN={nav1:"How to play",nav2:"Characters",nav6:"Karts",nav3:"Arenas",nav4:"Seasons",nav5:"FAQ",
 h1:"2v2 rooftop football with karts",hlead:"Drive along your goal line, send the ball back, and knock it off your rival's edge with your teammate. Fast matches on rooftops above the city.",
-cta1:"Coming soon to the App Store",cta2:"iPhone first",fc1:"characters",fc2:"arenas",fc3:"levels",fc4:"online",
+cta1:"Coming soon to the App Store",cta2:"iPhone first",fc1:"characters",fc5:"karts",fc2:"arenas",fc3:"levels",
 plK:"How to play",plH:"One finger is enough",s1b:"Drag your kart",s1s:"Slide left and right along your goal line to block the ball.",s2b:"Tap your kart",s2s:"A power kick that sends the ball flying at your rival.",s3b:"Flick sideways",s3s:"A quick dash that gets you to the ball first.",goal:"The goal: when the ball drops off your rival's edge, your team scores. Guard your own edge with your teammate.",
 ftK:"Why RADDA?",ftH:"Fast, social and fun",f1h:"2v2",f1p:"Team up with a friend, or with a teammate we find for you, against another team.",f2h:"Short matches",f2p:"Quick matches you can play anytime, anywhere.",f3h:"Power-ups that flip the match",f3p:"Grab power-ups on the pitch before your rival and use them at the right moment.",f4h:"A road of 140 levels",f4p:"Seven chapters, each ending with a boss. Beat it to open the next arena.",
-chK:"Characters",chH:"Pick your character",chP:"15 characters, each with its own kart and colours. All are the same size and strength; only the look changes.",
-c1:"Engineer",c2:"Witch",c3:"Warrior",c4:"Navigator",c5:"Diver",c6:"Courier",c7:"Jungle Man",c8:"Kestrel",c9:"Woodsman",c10:"Captain",c11:"Musician",c12:"Astronomer",c13:"Firefighter",c14:"Beekeeper",c15:"Climber",
+chK:"Characters",chH:"Pick your character",chP:"Seven characters at launch, with new ones coming with the seasons. All are the same size and strength; only the look changes.",soon:"Coming soon",
+ktK:"Karts",ktH:"Pick your kart",ktP:"Eight karts at launch, and any character rides any kart. New karts come with the seasons.",k1:"Engineer's kart",k2:"Witch's kart",k3:"Warrior's kart",k4:"Navigator's kart",k5:"Diver's kart",k6:"Courier's kart",k7:"Woodsman's kart",k8:"Saqr",
+plusH:"A gold version of every character and kart",plusP:"A gold outfit for your character and a gold kart that shines on the pitch. Gold versions come with Plus.",plusB:"Gold with Plus",gdN:"Normal → Gold",snL:"A new character and kart",
+c1:"Engineer",c2:"Witch",c3:"Warrior",c4:"Navigator",c5:"Diver",c6:"Courier",c9:"Woodsman",
 arK:"Arenas",arH:"Seven rooftop arenas",arP:"Start on Jeddah Roof and open a new arena with every chapter of the road.",
 a1:"Jeddah Roof",a2:"Candy Town",a3:"Desert Sunset",a4:"Corniche",a5:"Winter Roof",a6:"Neon City",a7:"Hijazi Old Town",
 a1c:"Chapter 1",a2c:"Chapter 2",a3c:"Chapter 3",a4c:"Chapter 4",a5c:"Chapter 5",a6c:"Chapter 6",a7c:"Chapter 7",
 snK:"Seasons",snH:"A new character and kart every season",snP:"Move up the Season Road to collect its rewards, and climb the leaderboards in your country and the world.",
-ss1:"Season 1",ss2:"Season 2",ss3:"Season 3",ss4:"Season 4",ss5:"Season 5",ss6:"Season 6",sk1:"Saqr",sk2:"Dune",sk3:"Frost",sk4:"Wave",sk5:"Spark",sk6:"Comet",
-sc1:"with the Warrior",sc2:"with the Jungle Man",sc3:"with the Kestrel",sc4:"with the Captain",sc5:"with the Musician",sc6:"with the Astronomer",snN:"Swipe to see every season.",
+ss1:"Season 1",ss2:"Season 2",ss3:"Season 3",ss4:"Season 4",ss5:"Season 5",ss6:"Season 6",sk1:"Saqr",sc1:"with the Warrior",snN:"Swipe to see every season.",
 frK:"With friends",frH:"A private room for you and your friends",fr1:"Invite up to three friends and play as two teams.",fr2:"With fewer than four, the computer fills the empty seats.",fr3:"Room matches are friendly, so trophies do not change.",
-fqK:"Questions",fqH:"FAQ",q1:"When does the game come out?",a1x:"Soon on the App Store.",q2:"Which devices?",a2x:"iPhone first.",q3:"Can I play offline?",a3x:"Yes, playing against the computer works without a connection. Playing with other people needs the internet.",q4:"Is it suitable for kids?",a4x:"Offline play from age 5, online play from age 8. Players under 13 need a parent's confirmation in the game. There is no free text chat.",q5:"Can I play with my friends?",a5x:"Yes, open the Friends room and invite up to three of them with a friend code.",
+fqK:"Questions",fqH:"FAQ",q1:"When does the game come out?",a1x:"Soon on the App Store.",q2:"Which devices?",a2x:"iPhone first.",q3:"Can I play offline?",a3x:"Yes, playing against the computer works without a connection. Playing with other people needs the internet.",q4:"Is it suitable for kids?",a4x:"Play from age 5. Players aged 5 to 12 play online after a parent's one-time approval in the game. There is no free text chat.",q5:"Can I play with my friends?",a5x:"Yes, open the Friends room and invite up to three of them with a friend code.",
 coH:"Contact us",coP:"Got a question or an idea? Email us and we will reply.",
 l1:"Terms of Service",l2:"Privacy Policy",l3:"Support",pub:"RADDA game developer · Riyadh, Saudi Arabia"};
 const AR={},nodes=[...document.querySelectorAll("[data-t]")];
 nodes.forEach(n=>AR[n.dataset.t]=n.textContent);
 const links=[...document.querySelectorAll("[data-href-en]")];links.forEach(a=>a.dataset.hrefAr=a.getAttribute("href"));
 const alts=[...document.querySelectorAll("[data-alt-en]")];alts.forEach(i=>i.dataset.altAr=i.alt);
-const btn=document.getElementById("lang"),howImg=document.getElementById("howImg"),steps=[...document.querySelectorAll("#steps li")];
-let L="ar",cur=steps[0];
+const btn=document.getElementById("lang");
+let L="ar";
 const ld=a=>"assets/img/ld-"+a+"-"+(L==="en"?"en":"ar")+".webp";
-function pick(li){cur=li;steps.forEach(s=>s.setAttribute("aria-current",s===li?"true":"false"));howImg.src=ld(li.dataset.ld)}
-steps.forEach(li=>{li.tabIndex=0;li.addEventListener("click",()=>pick(li));li.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(li)}})});
 function set(l){
  L=l;const en=l==="en",d=en?EN:AR,h=document.documentElement;
  h.lang=en?"en":"ar";h.dir=en?"ltr":"rtl";
@@ -380,7 +442,6 @@ function set(l){
  document.querySelectorAll("img[data-ld]").forEach(i=>i.src=ld(i.dataset.ld));
  alts.forEach(i=>i.alt=en?i.dataset.altEn:i.dataset.altAr);
  links.forEach(a=>a.href=en?a.dataset.hrefEn:a.dataset.hrefAr);
- pick(cur);
  btn.textContent=en?"العربية":"English";btn.lang=en?"ar":"en";
  document.title=en?"RADDA ردَّة":"ردَّة RADDA";
  try{localStorage.setItem("radda-lang",l)}catch(e){}
