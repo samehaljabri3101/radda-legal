@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ردَّة RADDA</title>
 <meta name="description" content="ردَّة: كرة قدم 2 ضد 2 بالسيارات فوق الأسطح. قريبًا على iPhone.">
 <link rel="canonical" href="https://radda.app/">
@@ -14,146 +14,153 @@
 <meta name="theme-color" content="#0b1020">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" as="image" href="assets/img/ld-jeddah-ar.webp">
 <style>
 @font-face{font-family:Cairo;src:url(assets/fonts/Cairo-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
 @font-face{font-family:Cairo;src:url(assets/fonts/Cairo-Black.ttf) format("truetype");font-weight:900;font-display:swap}
-:root{color-scheme:dark;--bg:#0b1020;--bg2:#121a30;--card:#18213b;--line:rgba(255,255,255,.1);--ink:#eef1f8;--dim:#a9b1c7;--or:#ff7414;--or2:#ffa149;--tq:#22d6ce}
+:root{color-scheme:dark;--bg:#0b1020;--bg2:#10182d;--card:#161f38;--card2:#1c2746;--line:rgba(255,255,255,.1);--ink:#f1f3f9;--dim:#aeb6cb;--or:#ff7414;--or2:#ffa149;--tq:#22d6ce;--gold:#f6c453}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,"SF Arabic","Segoe UI",Tahoma,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,.btn,.nav a,.lang{font-family:Cairo,-apple-system,"Segoe UI",sans-serif}
-h1,h2,h3{margin:0;line-height:1.2}
-h2{font-size:clamp(28px,6vw,44px);font-weight:900}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Cairo,-apple-system,"SF Arabic","Segoe UI",Tahoma,Arial,sans-serif;font-weight:700;overflow-x:clip;-webkit-text-size-adjust:100%}
+h1,h2,h3{margin:0;line-height:1.25;font-weight:900}
+h2{font-size:clamp(28px,6.4vw,46px)}
 h3{font-size:19px}
 p{margin:0}
 a{color:var(--tq)}
 img{max-width:100%;display:block}
-.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
-section{padding:64px 0}
-.lead{color:var(--dim);max-width:62ch;margin-top:10px;font-size:17px}
-.note{color:var(--dim);font-size:13px;margin-top:14px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.kick{display:inline-block;font-size:14px;color:var(--or2);letter-spacing:.02em;margin-bottom:6px}
+.lead{color:var(--dim);max-width:60ch;margin-top:10px;font-size:17px}
+.center{text-align:center}.center .lead{margin-inline:auto}
+:focus-visible{outline:3px solid var(--tq);outline-offset:3px}
 
 /* header */
-header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;gap:14px;height:60px}
+header{position:sticky;top:0;z-index:20;background:rgba(11,16,32,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:14px;height:62px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand img{width:38px;height:38px;border-radius:9px}
-.brand .wm{height:26px;width:auto}
-.nav{display:flex;gap:18px;margin-inline-start:auto}
-.nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+.brand img{width:38px;height:38px;border-radius:10px}
+.brand .wm{height:28px;width:auto;border-radius:0}
+.nav{display:flex;gap:22px;margin-inline-start:auto}
+.nav a{color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap}
 .nav a:hover{color:var(--or2)}
-.lang{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:0 16px;height:40px;font-size:15px;font-weight:700;cursor:pointer}
-.lang:focus-visible,.btn:focus-visible,.arw:focus-visible{outline:3px solid var(--tq);outline-offset:2px}
-@media(max-width:760px){.nav{display:none}.lang{margin-inline-start:auto}}
+.lang{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:0 18px;height:40px;font:700 15px Cairo,sans-serif;cursor:pointer}
+@media(max-width:820px){.nav{display:none}.lang{margin-inline-start:auto}}
 
 /* hero */
-.hero{position:relative;padding:28px 0 0;background:var(--bg);overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:url(assets/img/hero.webp) center 30%/cover no-repeat;opacity:.55}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,16,32,.35) 0%,rgba(11,16,32,.55) 45%,var(--bg) 92%)}
-.hero .wrap{position:relative;z-index:1;display:grid;justify-items:center;text-align:center}
-.logo{position:relative;width:min(78vw,420px);margin-top:12px}
-.logo .glow{position:absolute;inset:-22% -16%;width:132%;max-width:none;opacity:.9}
+.hero{position:relative;overflow:hidden;padding:36px 0 56px}
+.hero::before{content:"";position:absolute;inset:-40px;background:url(assets/img/hero-blur.webp) center 60%/cover no-repeat;opacity:.5}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(80% 60% at 50% 20%,rgba(11,16,32,.2),rgba(11,16,32,.8) 70%),linear-gradient(180deg,rgba(11,16,32,0) 60%,var(--bg))}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.logo{position:relative;width:min(80vw,400px)}
+[lang=en] .logo{width:min(86vw,500px)}
+.logo .glow{position:absolute;inset:-22% -16%;width:132%;max-width:none;opacity:.85}
 .logo .main{position:relative}
-[lang=en] .logo{width:min(84vw,520px)}
-h1{font-size:clamp(22px,5vw,34px);font-weight:900;margin-top:14px}
-.hero .lead{margin-inline:auto;color:#d5dbea}
-.ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:14px;font-size:17px;font-weight:900;text-decoration:none;border:0}
-.btn.or{background:linear-gradient(180deg,var(--or2),var(--or));color:#2a1100;box-shadow:0 6px 0 #b34c05}
-.btn.ghost{background:rgba(255,255,255,.08);color:var(--ink);border:1px solid var(--line)}
-.btn small{font-weight:700;font-size:13px;opacity:.85}
-.soon{cursor:default}
-.crew{display:flex;justify-content:center;align-items:flex-end;margin-top:26px;width:min(100%,640px)}
-.crew img{width:25%;height:auto;margin-inline:-3%;filter:drop-shadow(0 12px 18px rgba(0,0,0,.5))}
-.crew img:nth-child(2),.crew img:nth-child(3){position:relative;z-index:1;transform:translateY(4%)}
-.pad{height:38px;width:min(90%,560px);margin-top:-30px;border-radius:50%;background:radial-gradient(closest-side,rgba(34,214,206,.45),rgba(34,214,206,0))}
+h1{font-size:clamp(24px,4.6vw,38px);margin-top:18px}
+.hero .lead{color:#d9deeb;font-size:18px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 26px;border-radius:16px;font:900 17px Cairo,sans-serif;text-decoration:none;white-space:nowrap}
+.btn.or{background:linear-gradient(180deg,var(--or2),var(--or));color:#2a1100;box-shadow:0 6px 0 #b34c05,0 14px 30px rgba(255,116,20,.25)}
+.btn svg{width:22px;height:22px}
+.pill{font-size:14px;color:var(--dim)}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding:0;list-style:none}
+.facts li{background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px}
+.facts b{color:var(--gold);font-weight:900}
+.phone{position:relative;width:min(100%,330px);margin-inline:auto;aspect-ratio:540/1170;border-radius:44px;padding:10px;background:#05070f;box-shadow:0 0 0 2px #2b3456,0 40px 80px rgba(0,0,0,.55)}
+.phone img{width:100%;height:100%;object-fit:cover;border-radius:34px}
+.phone::after{content:"";position:absolute;top:20px;left:50%;width:30%;height:22px;border-radius:12px;background:#05070f;transform:translateX(-50%)}
+@media(max-width:860px){
+ .hero{padding-top:24px}
+ .hero .wrap{grid-template-columns:minmax(0,1fr);text-align:center;gap:34px}
+ .logo{margin-inline:auto}.hero .lead{margin-inline:auto}.ctas,.facts{justify-content:center}
+ .hero .phone{width:min(58vw,240px)}
+}
 
-/* trailer */
-.trailer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
-.frame{position:relative;aspect-ratio:9/16;max-width:320px;width:100%;margin-inline:auto;border-radius:34px;overflow:hidden;border:8px solid #050811;box-shadow:0 0 0 2px #2a3352,0 30px 60px rgba(0,0,0,.5)}
-.frame img{width:100%;height:100%;object-fit:cover}
-.play{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:10px;background:rgba(5,8,17,.45);text-align:center}
-.play span{width:76px;height:76px;border-radius:50%;background:var(--or);display:grid;place-items:center}
-.play span::before{content:"";border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #fff;margin-left:6px}
-.play b{font-family:Cairo,sans-serif;font-size:17px}
-@media(max-width:760px){.trailer{grid-template-columns:minmax(0,1fr)}}
+/* how to play */
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.steps{display:grid;gap:12px;margin-top:24px;padding:0;list-style:none}
+.steps li{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;cursor:pointer;transition:border-color .2s,background .2s}
+.steps li[aria-current=true]{border-color:var(--or);background:var(--card2)}
+.steps b{font-size:18px;display:block;font-weight:900}
+.steps span{color:var(--dim);font-size:15.5px}
+.steps i{flex:none;width:38px;height:38px;border-radius:50%;background:var(--or);color:#2a1100;font:900 18px/38px Cairo,sans-serif;text-align:center;font-style:normal}
+.goal{margin-top:16px;color:var(--dim);font-size:15.5px}
+.goal b{color:var(--ink)}
+@media(max-width:860px){.how{grid-template-columns:minmax(0,1fr)}.how .phone{width:min(70vw,290px)}}
 
 /* features */
-.band{background:var(--bg2)}
-.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.band{background:var(--bg2);border-block:1px solid var(--line)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
 .card p{color:var(--dim);margin-top:6px;font-size:15.5px}
-.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:12px;background:rgba(255,116,20,.15);color:var(--or2)}
+.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;margin-bottom:12px;background:rgba(255,116,20,.15);color:var(--or2)}
 .ico svg{width:26px;height:26px}
 .card:nth-child(even) .ico{background:rgba(34,214,206,.14);color:var(--tq)}
 @media(max-width:960px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.grid4{grid-template-columns:minmax(0,1fr)}}
 
-/* controls + screens */
-.play2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px;align-items:center}
-.steps{display:grid;gap:12px;margin-top:22px;padding:0;list-style:none}
-.steps li{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
-.steps b{font-family:Cairo,sans-serif;font-size:17px;display:block}
-.steps span{color:var(--dim);font-size:15px}
-.steps i{flex:none;width:36px;height:36px;border-radius:50%;background:var(--or);color:#2a1100;font:900 17px/36px Cairo,sans-serif;text-align:center;font-style:normal}
-.shots{position:relative}
-.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 14px;scrollbar-width:none}
-.rail::-webkit-scrollbar{display:none}
-.rail .frame{flex:0 0 min(62vw,250px);scroll-snap-align:center;border-width:6px;border-radius:28px;margin:0}
-.arws{display:flex;gap:10px;justify-content:center;margin-top:6px}
-.arw{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
-@media(max-width:860px){.play2{grid-template-columns:minmax(0,1fr)}}
-
 /* characters */
-.chars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
-.ch{position:relative;border-radius:22px;padding:16px 10px 14px;text-align:center;background:radial-gradient(120% 70% at 50% 100%,rgba(255,116,20,.35),rgba(255,116,20,0) 60%),var(--card);border:1px solid var(--line)}
-.ch:nth-child(even){background:radial-gradient(120% 70% at 50% 100%,rgba(34,214,206,.3),rgba(34,214,206,0) 60%),var(--card)}
-.ch img{height:200px;width:auto;margin:0 auto;object-fit:contain}
-.ch h3{margin-top:8px;font-size:20px}
-.ch p{color:var(--dim);font-size:14px}
-.later{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:18px;color:var(--dim);font-size:15px}
-.later div{display:flex;gap:6px}
-.later img{height:58px;width:auto;opacity:.9}
-@media(max-width:760px){.chars{grid-template-columns:repeat(2,minmax(0,1fr))}.ch img{height:170px}}
-
-/* pickups */
-.pus{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
-.pu{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
-.pu img{width:64px;height:64px;flex:none}
-.pu p{color:var(--dim);font-size:14.5px;margin-top:2px}
-@media(max-width:960px){.pus{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.pus{grid-template-columns:minmax(0,1fr)}}
+.chars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px}
+.ch{border-radius:22px;padding:14px 8px 12px;text-align:center;background:radial-gradient(110% 60% at 50% 100%,rgba(255,116,20,.28),rgba(255,116,20,0) 65%),var(--card);border:1px solid var(--line)}
+.ch:nth-child(even){background:radial-gradient(110% 60% at 50% 100%,rgba(34,214,206,.24),rgba(34,214,206,0) 65%),var(--card)}
+.ch img{height:190px;width:auto;margin:0 auto;object-fit:contain}
+.ch h3{margin-top:6px;font-size:17px}
+@media(max-width:960px){.chars{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.chars{grid-template-columns:repeat(2,minmax(0,1fr))}.ch img{height:160px}}
 
 /* arenas */
-.arenas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
-.ar{border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
-.ar img{aspect-ratio:9/10;width:100%;object-fit:cover}
-.ar div{padding:12px 14px}
-.ar p{color:var(--dim);font-size:14px}
-@media(max-width:860px){.arenas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.arenas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.ar{flex:1 1 calc(50% - 7px);position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.ar img{width:100%;aspect-ratio:1200/264;object-fit:cover}
+.ar div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 16px}
+.ar h3{font-size:18px}
+.ar small{color:var(--dim);font-size:13.5px}
+.ar.wide{flex-basis:100%}
+.ar.wide img{aspect-ratio:1200/220}
+.ar img{height:auto}
+@media(max-width:700px){.ar{flex-basis:100%}.ar img,.ar.wide img{aspect-ratio:1200/330}}
 
-/* follow */
-.follow{text-align:center;background:linear-gradient(180deg,var(--bg2),#1a1030);border-block:1px solid var(--line)}
-.follow .lead{margin-inline:auto}
-.mail{display:inline-block;margin-top:18px;font-family:Cairo,sans-serif;font-size:18px;direction:ltr}
+/* seasons */
+.seasons{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;margin-top:30px;scrollbar-width:thin}
+.ss{flex:0 0 min(78vw,360px);scroll-snap-align:start;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.ss img{width:100%;aspect-ratio:1200/400;object-fit:cover;object-position:50% 60%}
+[dir=rtl] .ss img{transform:scaleX(-1)}
+.ss div{padding:12px 16px 14px}
+.ss b{display:block;font-size:13.5px;color:var(--or2)}
+.ss h3{font-size:18px}
+.ss p{color:var(--dim);font-size:14.5px}
+.hint{color:var(--dim);font-size:13.5px;margin-top:4px}
 
-/* faq */
-.faq{max-width:800px;margin-top:24px}
+/* friends */
+.friends{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:6px;background:radial-gradient(60% 80% at 20% 50%,rgba(255,116,20,.2),transparent),radial-gradient(60% 80% at 80% 50%,rgba(34,214,206,.2),transparent),var(--card);border:1px solid var(--line);border-radius:26px;padding:22px 14px}
+.vs .t{display:grid;gap:4px;justify-items:center}
+.vs img{width:min(100%,190px);height:auto}
+.vs em{font-style:normal;font:900 28px Cairo,sans-serif;color:var(--gold)}
+.vs small{font-size:13.5px;color:var(--dim)}
+.list{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.list li{display:flex;gap:10px;align-items:flex-start;color:var(--dim);font-size:16px}
+.list li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--tq);margin-top:10px}
+@media(max-width:860px){.friends{grid-template-columns:minmax(0,1fr)}}
+
+/* faq + contact */
+.faq{max-width:820px;margin:26px auto 0}
 details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px}
-summary{cursor:pointer;padding:16px 18px;font-family:Cairo,sans-serif;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary{cursor:pointer;padding:16px 18px;font-weight:900;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--or2);font-size:22px;line-height:1}
+summary::after{content:"+";color:var(--or2);font-size:24px;line-height:1}
 details[open] summary::after{content:"−"}
 details p{padding:0 18px 16px;color:var(--dim)}
+.contact{background:linear-gradient(180deg,var(--bg2),#1a1230);border-block:1px solid var(--line)}
+.mail{display:inline-block;margin-top:16px;font-size:20px;direction:ltr;unicode-bidi:isolate}
 
-/* footer */
-footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#080c19}
+footer{padding:40px 0 calc(36px + env(safe-area-inset-bottom));background:#080c19}
 footer .wrap{display:grid;gap:14px;justify-items:center;text-align:center}
-footer img{height:54px;width:auto}
-.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px}
-.links a{color:var(--ink);text-decoration:none;font-weight:700}
-footer small{color:var(--dim)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+footer .fl{height:54px;width:auto}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px}
+.links a{color:var(--ink);text-decoration:none}
+footer small{color:var(--dim);font-size:13.5px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
@@ -164,196 +171,224 @@ footer small{color:var(--dim)}
    <a href="#play" data-t="nav1">طريقة اللعب</a>
    <a href="#chars" data-t="nav2">الشخصيات</a>
    <a href="#arenas" data-t="nav3">الملاعب</a>
-   <a href="#faq" data-t="nav4">الأسئلة</a>
+   <a href="#seasons" data-t="nav4">المواسم</a>
+   <a href="#faq" data-t="nav5">الأسئلة</a>
   </nav>
-  <button class="lang" id="lang" type="button">English</button>
+  <button class="lang" id="lang" type="button" lang="en">English</button>
  </div>
 </header>
 
 <main id="top">
 <section class="hero">
  <div class="wrap">
-  <div class="logo"><img class="glow" data-glow src="assets/img/glow-ar.webp" alt=""><img class="main" data-logo src="assets/img/logo-ar.webp" alt="ردَّة RADDA"></div>
-  <h1 data-t="h1">كرة قدم 2 ضد 2 بالسيارات فوق الأسطح</h1>
-  <p class="lead" data-t="hlead">ادفع الكرة بسيارتك، صدّ عن مرماك، وسجّل في مرمى الخصم مع زميلك. مباريات سريعة على سطح عمارة في نص المدينة.</p>
-  <div class="ctas">
-   <span class="btn or soon" aria-disabled="true"><span data-t="cta1">قريبًا على App Store</span></span>
-   <!-- <a class="btn ghost" href="#trailer" data-t="cta2">شاهد الإعلان</a> -->
+  <div>
+   <div class="logo"><img class="glow" data-glow src="assets/img/glow-ar.webp" alt=""><img class="main" data-logo src="assets/img/logo-ar.webp" alt="ردَّة RADDA"></div>
+   <h1 data-t="h1">كرة قدم 2 ضد 2 بالسيارات فوق الأسطح</h1>
+   <p class="lead" data-t="hlead">قُد سيارتك على خط مرماك، وردّ الكرة، وأسقطها من حافة الخصم مع زميلك. مباريات سريعة فوق سطوح المدن.</p>
+   <div class="ctas">
+    <span class="btn or" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.9-.8-3.1-.8c-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.4-1-2.4-3.6zM14.1 5.6c.6-.8 1.1-1.8 1-2.9-1 0-2.1.7-2.8 1.5-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.6 2.8-1.4z"/></svg><span data-t="cta1">قريبًا على App Store</span></span>
+    <span class="pill" data-t="cta2">على iPhone أولًا</span>
+   </div>
+   <ul class="facts">
+    <li><b>15</b> <span data-t="fc1">شخصية</span></li>
+    <li><b>7</b> <span data-t="fc2">ملاعب</span></li>
+    <li><b>140</b> <span data-t="fc3">مرحلة</span></li>
+    <li><b>2 × 2</b> <span data-t="fc4">أونلاين</span></li>
+   </ul>
   </div>
-  <div class="crew">
-   <img src="assets/img/char-witch.webp" alt="" loading="eager">
-   <img src="assets/img/char-engineer.webp" alt="" loading="eager">
-   <img src="assets/img/char-warrior.webp" alt="" loading="eager">
-   <img src="assets/img/char-navigator.webp" alt="" loading="eager">
-  </div>
-  <div class="pad"></div>
+  <div class="phone"><img data-ld="jeddah" src="assets/img/ld-jeddah-ar.webp" alt="شاشة من اللعبة: ملعب سطح جدة" data-alt-en="Game screen: Jeddah Roof arena" fetchpriority="high"></div>
  </div>
 </section>
 
-<section id="trailer">
- <div class="wrap trailer">
+<section id="play">
+ <div class="wrap how">
   <div>
-   <h2 data-t="trH">ملعب فوق السحاب</h2>
-   <p class="lead" data-t="trP">فريقين، كل فريق لاعبين، وأربع جهات مفتوحة. كل جهة مرمى، وأي كرة تعدّي خط فريقك تنحسب للخصم. أول فريق يوصل للنقاط يكسب.</p>
-   <!-- <p class="note" data-t="trN">مكان الإعلان الرسمي. يتركّب هنا أول ما يجهز.</p> -->
+   <span class="kick" data-t="plK">طريقة اللعب</span>
+   <h2 data-t="plH">إصبع واحد يكفي</h2>
+   <ol class="steps" id="steps">
+    <li data-ld="candy" aria-current="true"><i>1</i><div><b data-t="s1b">اسحب سيارتك</b><span data-t="s1s">تتحرك يمينًا ويسارًا على خط مرماك لتصدّ الكرة.</span></div></li>
+    <li data-ld="jeddah"><i>2</i><div><b data-t="s2b">انقر على سيارتك</b><span data-t="s2s">ضربة قوية ترسل الكرة بسرعة نحو الخصم.</span></div></li>
+    <li data-ld="desert"><i>3</i><div><b data-t="s3b">اسحب بسرعة إلى الجانب</b><span data-t="s3s">اندفاعة خاطفة تصل بها إلى الكرة قبل غيرك.</span></div></li>
+   </ol>
+   <p class="goal" data-t="goal">الهدف: إذا سقطت الكرة من حافة خصمك فهو هدف لفريقك، فاحمِ حافتك مع زميلك.</p>
   </div>
-  <div class="frame"><img src="assets/img/trailer-poster.webp" alt="" loading="lazy"><div class="play"><span></span><b data-t="trB">الإعلان قريبًا</b></div></div>
+  <div class="phone"><img id="howImg" src="assets/img/ld-candy-ar.webp" alt="" loading="lazy"></div>
  </div>
 </section>
 
 <section class="band">
  <div class="wrap">
-  <h2 data-t="ftH">ليش ردَّة؟</h2>
+  <span class="kick" data-t="ftK">لماذا ردَّة؟</span>
+  <h2 data-t="ftH">سريعة، جماعية، وممتعة</h2>
   <div class="grid4">
-   <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M10 20c0-3 3-5 6-5s6 2 6 5"/></svg></div><h3 data-t="f1h">2 ضد 2</h3><p data-t="f1p">العب مع صديقك، أو نلقى لك زميل ونواجه فريق ثاني.</p></div>
-   <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></div><h3 data-t="f2h">مباراة في 3 دقايق</h3><p data-t="f2p">مباريات قصيرة وسريعة، تنلعب في أي وقت وأي مكان.</p></div>
-   <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3 data-t="f3h">مكافآت تقلب المباراة</h3><p data-t="f3p">ثلج، برق، درع، وصدام كبير. التقطها قبل خصمك.</p></div>
-   <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><path d="M3 3l18 18"/></svg></div><h3 data-t="f4h">تدريب بدون إنترنت</h3><p data-t="f4p">العب ضد الكمبيوتر حتى لو ما عندك اتصال.</p></div>
+   <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M10 20c0-3 3-5 6-5s6 2 6 5"/></svg></div><h3 data-t="f1h">2 ضد 2</h3><p data-t="f1p">العب مع صديقك، أو مع زميل نختاره لك، ضد فريق آخر.</p></div>
+   <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></div><h3 data-t="f2h">مباريات قصيرة</h3><p data-t="f2p">مباراة سريعة تلعبها في أي وقت وفي أي مكان.</p></div>
+   <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3 data-t="f3h">مكافآت تقلب المباراة</h3><p data-t="f3p">التقط المكافآت في الملعب قبل خصمك واستخدمها في الوقت المناسب.</p></div>
+   <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V6l8-3 8 3v14"/><path d="M9 20v-5h6v5M4 11h16"/></svg></div><h3 data-t="f4h">طريق من 140 مرحلة</h3><p data-t="f4p">سبعة فصول، في نهاية كل فصل زعيم، وبالفوز عليه يُفتح الملعب التالي.</p></div>
   </div>
  </div>
 </section>
 
-<section id="play">
- <div class="wrap play2">
-  <div>
-   <h2 data-t="plH">إصبع واحد يكفي</h2>
-   <ol class="steps">
-    <li><i>1</i><div><b data-t="s1b">اسحب سيارتك</b><span data-t="s1s">تتحرك يمين ويسار على خط مرماك، والصدّ تلقائي.</span></div></li>
-    <li><i>2</i><div><b data-t="s2b">انقر على سيارتك</b><span data-t="s2s">ضربة قوية ترجّع الكرة بسرعة لمرمى الخصم.</span></div></li>
-    <li><i>3</i><div><b data-t="s3b">اسحب بسرعة</b><span data-t="s3s">اندفاع خاطف يوصلك للكرة قبل المدافع.</span></div></li>
-   </ol>
-  </div>
-  <div class="shots">
-   <div class="rail" id="rail" tabindex="0" aria-label="صور اللعب">
-    <div class="frame"><img src="assets/img/screen-1.webp?v=2" data-shot="1" alt="" loading="lazy"></div>
-    <div class="frame"><img src="assets/img/screen-2.webp?v=2" data-shot="2" alt="" loading="lazy"></div>
-    <div class="frame"><img src="assets/img/screen-3.webp?v=2" data-shot="3" alt="" loading="lazy"></div>
-    <div class="frame"><img src="assets/img/screen-6.webp?v=2" data-shot="6" alt="" loading="lazy"></div>
-   </div>
-   <div class="arws"><button class="arw" type="button" id="prev" aria-label="السابق">‹</button><button class="arw" type="button" id="next" aria-label="التالي">›</button></div>
-   <p class="note" style="text-align:center" data-t="shN">صور من مرحلة التصميم، والشكل النهائي ممكن يختلف.</p>
-  </div>
- </div>
-</section>
-
-<section id="chars" class="band">
- <div class="wrap">
+<section id="chars">
+ <div class="wrap center">
+  <span class="kick" data-t="chK">الشخصيات</span>
   <h2 data-t="chH">اختر شخصيتك</h2>
-  <p class="lead" data-t="chP">كل شخصية تركب أي سيارة. أربع شخصيات مع الإطلاق، والباقي جاي.</p>
+  <p class="lead" data-t="chP">15 شخصية، لكل واحدة سيارتها وألوانها. كل الشخصيات بنفس الحجم والقوة، والفرق في الشكل فقط.</p>
   <div class="chars">
-   <div class="ch"><img src="assets/img/char-engineer.webp" alt="" loading="lazy"><h3 data-t="c1">المهندس</h3></div>
-   <div class="ch"><img src="assets/img/char-witch.webp" alt="" loading="lazy"><h3 data-t="c2">الساحرة</h3></div>
-   <div class="ch"><img src="assets/img/char-warrior.webp" alt="" loading="lazy"><h3 data-t="c3">المحارب</h3></div>
-   <div class="ch"><img src="assets/img/char-navigator.webp" alt="" loading="lazy"><h3 data-t="c4">الملّاح</h3></div>
-  </div>
-  <div class="later"><b data-t="soon">قريبًا</b><div><img src="assets/img/soon-diver.webp" alt="" loading="lazy"><img src="assets/img/soon-courier.webp" alt="" loading="lazy"><img src="assets/img/soon-lion.webp" alt="" loading="lazy"><img src="assets/img/soon-kestrel.webp" alt="" loading="lazy"></div></div>
- </div>
-</section>
-
-<section id="pickups">
- <div class="wrap">
-  <h2 data-t="puH">المكافآت</h2>
-  <p class="lead" data-t="puP">تطلع في مكان عشوائي من الملعب. اللي يوصلها أول يستفيد منها.</p>
-  <div class="pus">
-   <div class="pu"><img src="assets/img/pu-ice.webp" alt=""><div><h3 data-t="p1h">ثلج</h3><p data-t="p1p">يجمّد سيارة الخصم في قالب ثلج.</p></div></div>
-   <div class="pu"><img src="assets/img/pu-bolt.webp" alt=""><div><h3 data-t="p2h">برق</h3><p data-t="p2p">يطيّر شحنة ضربة الخصم ويبطّئه.</p></div></div>
-   <div class="pu"><img src="assets/img/pu-shield.webp" alt=""><div><h3 data-t="p3h">درع</h3><p data-t="p3p">جدار زجاج يحمي مرماك.</p></div></div>
-   <div class="pu"><img src="assets/img/pu-bumper.webp" alt=""><div><h3 data-t="p4h">صدام كبير</h3><p data-t="p4p">صدامك يكبر مرة ونص.</p></div></div>
+   <div class="ch"><img src="assets/img/ch-engineer.webp" alt="" loading="lazy"><h3 data-t="c1">المهندس</h3></div>
+   <div class="ch"><img src="assets/img/ch-witch.webp" alt="" loading="lazy"><h3 data-t="c2">الساحرة</h3></div>
+   <div class="ch"><img src="assets/img/ch-warrior.webp" alt="" loading="lazy"><h3 data-t="c3">المحارب</h3></div>
+   <div class="ch"><img src="assets/img/ch-navigator.webp" alt="" loading="lazy"><h3 data-t="c4">الملّاح</h3></div>
+   <div class="ch"><img src="assets/img/ch-diver.webp" alt="" loading="lazy"><h3 data-t="c5">الغوّاص</h3></div>
+   <div class="ch"><img src="assets/img/ch-courier.webp" alt="" loading="lazy"><h3 data-t="c6">الساعي</h3></div>
+   <div class="ch"><img src="assets/img/ch-lion.webp" alt="" loading="lazy"><h3 data-t="c7">رجل الغابة</h3></div>
+   <div class="ch"><img src="assets/img/ch-kestrel.webp" alt="" loading="lazy"><h3 data-t="c8">الصقر</h3></div>
+   <div class="ch"><img src="assets/img/ch-woodsman.webp" alt="" loading="lazy"><h3 data-t="c9">الحطّاب</h3></div>
+   <div class="ch"><img src="assets/img/ch-captain.webp" alt="" loading="lazy"><h3 data-t="c10">القبطانة</h3></div>
+   <div class="ch"><img src="assets/img/ch-musician.webp" alt="" loading="lazy"><h3 data-t="c11">العازف</h3></div>
+   <div class="ch"><img src="assets/img/ch-astronomer.webp" alt="" loading="lazy"><h3 data-t="c12">الفلكيّة</h3></div>
+   <div class="ch"><img src="assets/img/ch-firefighter.webp" alt="" loading="lazy"><h3 data-t="c13">رجل الإطفاء</h3></div>
+   <div class="ch"><img src="assets/img/ch-beekeeper.webp" alt="" loading="lazy"><h3 data-t="c14">النحّالة</h3></div>
+   <div class="ch"><img src="assets/img/ch-climber.webp" alt="" loading="lazy"><h3 data-t="c15">المتسلّق</h3></div>
   </div>
  </div>
 </section>
 
 <section id="arenas" class="band">
  <div class="wrap">
-  <h2 data-t="arH">الملاعب</h2>
-  <p class="lead" data-t="arP">كل ملعب على سطح، وكل سطح له جوّه.</p>
+  <span class="kick" data-t="arK">الملاعب</span>
+  <h2 data-t="arH">سبعة ملاعب فوق السطوح</h2>
+  <p class="lead" data-t="arP">تبدأ من سطح جدة، وتفتح ملعبًا جديدًا مع كل فصل في الطريق.</p>
   <div class="arenas">
-   <div class="ar"><img src="assets/img/arena-1.webp" alt="" loading="lazy"><div><h3 data-t="a1">سطح جدة</h3></div></div>
-   <div class="ar"><img src="assets/img/arena-2.webp" alt="" loading="lazy"><div><h3 data-t="a2">صحراء الغروب</h3></div></div>
-   <div class="ar"><img src="assets/img/arena-3.webp" alt="" loading="lazy"><div><h3 data-t="a3">كورنيش البحر</h3></div></div>
-   <div class="ar"><img src="assets/img/arena-6.webp" alt="" loading="lazy"><div><h3 data-t="a4">مدينة الحلاوة</h3></div></div>
+   <div class="ar wide"><img src="assets/img/bn-a_jeddah.webp" alt="" loading="lazy"><div><h3 data-t="a1">سطح جدة</h3><small data-t="a1c">الفصل 1</small></div></div>
+   <div class="ar"><img src="assets/img/bn-a_candy.webp" alt="" loading="lazy"><div><h3 data-t="a2">مدينة الحلاوة</h3><small data-t="a2c">الفصل 2</small></div></div>
+   <div class="ar"><img src="assets/img/bn-a_desert.webp" alt="" loading="lazy"><div><h3 data-t="a3">صحراء الغروب</h3><small data-t="a3c">الفصل 3</small></div></div>
+   <div class="ar"><img src="assets/img/bn-a_corniche.webp" alt="" loading="lazy"><div><h3 data-t="a4">كورنيش البحر</h3><small data-t="a4c">الفصل 4</small></div></div>
+   <div class="ar"><img src="assets/img/bn-a_winter.webp" alt="" loading="lazy"><div><h3 data-t="a5">سطح الشتاء</h3><small data-t="a5c">الفصل 5</small></div></div>
+   <div class="ar"><img src="assets/img/bn-a_neon.webp" alt="" loading="lazy"><div><h3 data-t="a6">مدينة النيون</h3><small data-t="a6c">الفصل 6</small></div></div>
+   <div class="ar"><img src="assets/img/bn-a_hijazi.webp" alt="" loading="lazy"><div><h3 data-t="a7">سطوح البلد</h3><small data-t="a7c">الفصل 7</small></div></div>
   </div>
  </div>
 </section>
 
-<section class="follow">
+<section id="seasons">
  <div class="wrap">
-  <h2 data-t="foH">تواصل معنا</h2>
-  <p class="lead" data-t="foP">عندك سؤال أو اقتراح؟ راسلنا وبنرد عليك.</p>
-  <a class="mail" href="mailto:support@radda.app">support@radda.app</a>
+  <span class="kick" data-t="snK">المواسم</span>
+  <h2 data-t="snH">كل موسم بشخصية وسيارة جديدتين</h2>
+  <p class="lead" data-t="snP">تقدّم في طريق الموسم واجمع مكافآته، وتنافس على لوحة الصدارة في بلدك وفي العالم.</p>
+  <div class="seasons">
+   <div class="ss"><img src="assets/img/bn-s_saqr.webp" alt="" loading="lazy"><div><b data-t="ss1">الموسم 1</b><h3 data-t="sk1">صقر</h3><p data-t="sc1">مع المحارب</p></div></div>
+   <div class="ss"><img src="assets/img/bn-s_dune.webp" alt="" loading="lazy"><div><b data-t="ss2">الموسم 2</b><h3 data-t="sk2">الكثيب</h3><p data-t="sc2">مع رجل الغابة</p></div></div>
+   <div class="ss"><img src="assets/img/bn-s_frost.webp" alt="" loading="lazy"><div><b data-t="ss3">الموسم 3</b><h3 data-t="sk3">الصقيع</h3><p data-t="sc3">مع الصقر</p></div></div>
+   <div class="ss"><img src="assets/img/bn-s_wave.webp" alt="" loading="lazy"><div><b data-t="ss4">الموسم 4</b><h3 data-t="sk4">الموجة</h3><p data-t="sc4">مع القبطانة</p></div></div>
+   <div class="ss"><img src="assets/img/bn-s_spark.webp" alt="" loading="lazy"><div><b data-t="ss5">الموسم 5</b><h3 data-t="sk5">الشرارة</h3><p data-t="sc5">مع العازف</p></div></div>
+   <div class="ss"><img src="assets/img/bn-s_comet.webp" alt="" loading="lazy"><div><b data-t="ss6">الموسم 6</b><h3 data-t="sk6">المذنّب</h3><p data-t="sc6">مع الفلكيّة</p></div></div>
+  </div>
+  <p class="hint" data-t="snN">اسحب لترى كل المواسم.</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap friends">
+  <div>
+   <span class="kick" data-t="frK">مع الأصدقاء</span>
+   <h2 data-t="frH">غرفة خاصة لك ولأصدقائك</h2>
+   <ul class="list">
+    <li data-t="fr1">ادعُ حتى ثلاثة أصدقاء، وتلعبون فريقين ضد بعض.</li>
+    <li data-t="fr2">إذا كنتم أقل من أربعة، يلعب الكمبيوتر في المقاعد الفارغة.</li>
+    <li data-t="fr3">مباريات الغرفة ودّية، فلا تتغير فيها الكؤوس.</li>
+   </ul>
+  </div>
+  <div class="vs" aria-hidden="true">
+   <div class="t"><img src="assets/img/kt-engineer_orange.webp" alt="" loading="lazy"><img src="assets/img/kt-navigator_orange.webp" alt="" loading="lazy"></div>
+   <em>VS</em>
+   <div class="t"><img src="assets/img/kt-witch_teal.webp" alt="" loading="lazy"><img src="assets/img/kt-warrior_teal.webp" alt="" loading="lazy"></div>
+  </div>
  </div>
 </section>
 
 <section id="faq">
- <div class="wrap">
+ <div class="wrap center">
+  <span class="kick" data-t="fqK">أسئلة</span>
   <h2 data-t="fqH">أسئلة شائعة</h2>
-  <div class="faq">
-   <details><summary data-t="q1">متى تنزل اللعبة؟</summary><p data-t="a1x">قريبًا على App Store.</p></details>
-   <details><summary data-t="q2">على أي أجهزة؟</summary><p data-t="a2x">على iPhone أولًا.</p></details>
-   <details><summary data-t="q3">أقدر ألعب بدون إنترنت؟</summary><p data-t="a3x">إيه، التدريب ضد الكمبيوتر يشتغل بدون اتصال. اللعب مع الناس يحتاج إنترنت.</p></details>
-   <details><summary data-t="q4">تناسب الأطفال؟</summary><p data-t="a4x">من 8 سنوات وفوق تنفتح كل الأطوار. من 5 إلى 7 سنوات اللعب ضد الكمبيوتر بس. وأقل من 13 سنة يحتاج موافقة ولي الأمر.</p></details>
-   <details><summary data-t="q5">كيف أتواصل معكم؟</summary><p><span data-t="a5x">راسلنا على</span> <a href="mailto:support@radda.app">support@radda.app</a></p></details>
+  <div class="faq" style="text-align:start">
+   <details><summary data-t="q1">متى تصدر اللعبة؟</summary><p data-t="a1x">قريبًا على App Store.</p></details>
+   <details><summary data-t="q2">على أي الأجهزة؟</summary><p data-t="a2x">على iPhone أولًا.</p></details>
+   <details><summary data-t="q3">هل أستطيع اللعب دون إنترنت؟</summary><p data-t="a3x">نعم، اللعب ضد الكمبيوتر يعمل دون اتصال، واللعب مع الآخرين يحتاج إلى الإنترنت.</p></details>
+   <details><summary data-t="q4">هل تناسب الأطفال؟</summary><p data-t="a4x">اللعب دون اتصال من عمر 5 سنوات، واللعب عبر الإنترنت من عمر 8 سنوات. ومن هم دون 13 سنة يحتاجون إلى موافقة وليّ الأمر داخل اللعبة. ولا توجد دردشة نصية حرة.</p></details>
+   <details><summary data-t="q5">هل أستطيع اللعب مع أصدقائي؟</summary><p data-t="a5x">نعم، افتح غرفة الأصدقاء وادعُ حتى ثلاثة منهم برمز الصديق.</p></details>
   </div>
+ </div>
+</section>
+
+<section class="contact center">
+ <div class="wrap">
+  <h2 data-t="coH">تواصل معنا</h2>
+  <p class="lead" data-t="coP">لديك سؤال أو اقتراح؟ راسلنا وسنرد عليك.</p>
+  <a class="mail" href="mailto:support@radda.app">support@radda.app</a>
  </div>
 </section>
 </main>
 
 <footer>
  <div class="wrap">
-  <img data-logo src="assets/img/logo-ar.webp" alt="ردَّة RADDA" loading="lazy">
+  <img class="fl" data-logo src="assets/img/logo-ar.webp" alt="ردَّة RADDA" loading="lazy">
   <div class="links">
    <a href="https://radda.app/terms/#ar" data-href-en="https://radda.app/terms/#en" data-t="l1">شروط الاستخدام</a>
    <a href="https://radda.app/privacy/#ar" data-href-en="https://radda.app/privacy/#en" data-t="l2">سياسة الخصوصية</a>
    <a href="mailto:support@radda.app" data-t="l3">الدعم</a>
   </div>
-  <small data-t="pub">مطوّر لعبة ردَّة · الرياض، السعودية</small>
-  <small>© 2026 RADDA · support@radda.app</small>
+  <small data-t="pub">مطوّر لعبة ردَّة · الرياض، المملكة العربية السعودية</small>
+  <small>© 2026 RADDA</small>
  </div>
 </footer>
 
 <script>
 {
-const EN={nav1:"How to play",nav2:"Characters",nav3:"Arenas",nav4:"FAQ",
-h1:"2v2 rooftop football with karts",hlead:"Push the ball with your kart, guard your goal and score with your teammate. Fast matches on a rooftop above the city.",
-cta1:"Coming soon to the App Store",cta2:"Watch the trailer",
-trH:"A pitch above the clouds",trP:"Two teams of two, four open sides. Every side is a goal, and any ball that crosses your line counts for the other team. First team to the target score wins.",trN:"The official trailer goes here once it is ready.",trB:"Trailer coming soon",
-ftH:"Why RADDA?",f1h:"2v2",f1p:"Team up with a friend, or we find you a teammate to face another team.",f2h:"3-minute matches",f2p:"Short, fast matches you can play anytime, anywhere.",f3h:"Power-ups that flip the match",f3p:"Ice, Lightning, Shield and Big Bumper. Grab them before your rival.",f4h:"Offline practice",f4p:"Play against the computer even with no connection.",
-plH:"One finger is enough",s1b:"Drag your kart",s1s:"Slide left and right along your goal line. Blocking is automatic.",s2b:"Tap your kart",s2s:"A power kick that fires the ball back at the other goal.",s3b:"Flick fast",s3s:"A quick dash that gets you to the ball before the defender.",shN:"Images from the design stage. The final look may differ.",
-chH:"Pick your character",chP:"Every character rides any kart. Four at launch, more on the way.",c1:"Engineer",c2:"Witch",c3:"Warrior",c4:"Navigator",soon:"Coming soon",
-puH:"Power-ups",puP:"They appear at a random spot on the pitch. Whoever reaches one first gets it.",p1h:"Ice",p1p:"Freezes an opponent's kart in a block of ice.",p2h:"Lightning",p2p:"Drains the opponent's kick charge and slows them down.",p3h:"Shield",p3p:"A glass wall that guards your goal.",p4h:"Big Bumper",p4p:"Your bumper grows 1.5 times.",
-arH:"Arenas",arP:"Every arena is a rooftop, and every rooftop has its own mood.",a1:"Jeddah Roof",a2:"Desert Sunset",a3:"Corniche",a4:"Candy Town",
-foH:"Contact us",foP:"Got a question or an idea? Email us and we will get back to you.",
-fqH:"FAQ",q1:"When does the game come out?",a1x:"Soon on the App Store.",q2:"Which devices?",a2x:"iPhone first.",q3:"Can I play offline?",a3x:"Yes, practice against the computer works without a connection. Playing with other people needs the internet.",q4:"Is it suitable for kids?",a4x:"Ages 8 and up get every mode. Ages 5 to 7 play against the computer only. Under 13 needs a parent's confirmation.",q5:"How do I contact you?",a5x:"Email us at",
-l1:"Terms of Service",l2:"Privacy Policy",l3:"Support",pub:"RADDA game developer · Riyadh, Saudi Arabia",railL:"Gameplay images"};
+const EN={nav1:"How to play",nav2:"Characters",nav3:"Arenas",nav4:"Seasons",nav5:"FAQ",
+h1:"2v2 rooftop football with karts",hlead:"Drive along your goal line, send the ball back, and knock it off your rival's edge with your teammate. Fast matches on rooftops above the city.",
+cta1:"Coming soon to the App Store",cta2:"iPhone first",fc1:"characters",fc2:"arenas",fc3:"levels",fc4:"online",
+plK:"How to play",plH:"One finger is enough",s1b:"Drag your kart",s1s:"Slide left and right along your goal line to block the ball.",s2b:"Tap your kart",s2s:"A power kick that sends the ball flying at your rival.",s3b:"Flick sideways",s3s:"A quick dash that gets you to the ball first.",goal:"The goal: when the ball drops off your rival's edge, your team scores. Guard your own edge with your teammate.",
+ftK:"Why RADDA?",ftH:"Fast, social and fun",f1h:"2v2",f1p:"Team up with a friend, or with a teammate we find for you, against another team.",f2h:"Short matches",f2p:"Quick matches you can play anytime, anywhere.",f3h:"Power-ups that flip the match",f3p:"Grab power-ups on the pitch before your rival and use them at the right moment.",f4h:"A road of 140 levels",f4p:"Seven chapters, each ending with a boss. Beat it to open the next arena.",
+chK:"Characters",chH:"Pick your character",chP:"15 characters, each with its own kart and colours. All are the same size and strength; only the look changes.",
+c1:"Engineer",c2:"Witch",c3:"Warrior",c4:"Navigator",c5:"Diver",c6:"Courier",c7:"Jungle Man",c8:"Kestrel",c9:"Woodsman",c10:"Captain",c11:"Musician",c12:"Astronomer",c13:"Firefighter",c14:"Beekeeper",c15:"Climber",
+arK:"Arenas",arH:"Seven rooftop arenas",arP:"Start on Jeddah Roof and open a new arena with every chapter of the road.",
+a1:"Jeddah Roof",a2:"Candy Town",a3:"Desert Sunset",a4:"Corniche",a5:"Winter Roof",a6:"Neon City",a7:"Hijazi Old Town",
+a1c:"Chapter 1",a2c:"Chapter 2",a3c:"Chapter 3",a4c:"Chapter 4",a5c:"Chapter 5",a6c:"Chapter 6",a7c:"Chapter 7",
+snK:"Seasons",snH:"A new character and kart every season",snP:"Move up the Season Road to collect its rewards, and climb the leaderboards in your country and the world.",
+ss1:"Season 1",ss2:"Season 2",ss3:"Season 3",ss4:"Season 4",ss5:"Season 5",ss6:"Season 6",sk1:"Saqr",sk2:"Dune",sk3:"Frost",sk4:"Wave",sk5:"Spark",sk6:"Comet",
+sc1:"with the Warrior",sc2:"with the Jungle Man",sc3:"with the Kestrel",sc4:"with the Captain",sc5:"with the Musician",sc6:"with the Astronomer",snN:"Swipe to see every season.",
+frK:"With friends",frH:"A private room for you and your friends",fr1:"Invite up to three friends and play as two teams.",fr2:"With fewer than four, the computer fills the empty seats.",fr3:"Room matches are friendly, so trophies do not change.",
+fqK:"Questions",fqH:"FAQ",q1:"When does the game come out?",a1x:"Soon on the App Store.",q2:"Which devices?",a2x:"iPhone first.",q3:"Can I play offline?",a3x:"Yes, playing against the computer works without a connection. Playing with other people needs the internet.",q4:"Is it suitable for kids?",a4x:"Offline play from age 5, online play from age 8. Players under 13 need a parent's confirmation in the game. There is no free text chat.",q5:"Can I play with my friends?",a5x:"Yes, open the Friends room and invite up to three of them with a friend code.",
+coH:"Contact us",coP:"Got a question or an idea? Email us and we will reply.",
+l1:"Terms of Service",l2:"Privacy Policy",l3:"Support",pub:"RADDA game developer · Riyadh, Saudi Arabia"};
 const AR={},nodes=[...document.querySelectorAll("[data-t]")];
 nodes.forEach(n=>AR[n.dataset.t]=n.textContent);
-const railEl=document.getElementById("rail"),arL=railEl.getAttribute("aria-label");
 const links=[...document.querySelectorAll("[data-href-en]")];links.forEach(a=>a.dataset.hrefAr=a.getAttribute("href"));
-const btn=document.getElementById("lang");
+const alts=[...document.querySelectorAll("[data-alt-en]")];alts.forEach(i=>i.dataset.altAr=i.alt);
+const btn=document.getElementById("lang"),howImg=document.getElementById("howImg"),steps=[...document.querySelectorAll("#steps li")];
+let L="ar",cur=steps[0];
+const ld=a=>"assets/img/ld-"+a+"-"+(L==="en"?"en":"ar")+".webp";
+function pick(li){cur=li;steps.forEach(s=>s.setAttribute("aria-current",s===li?"true":"false"));howImg.src=ld(li.dataset.ld)}
+steps.forEach(li=>{li.tabIndex=0;li.addEventListener("click",()=>pick(li));li.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(li)}})});
 function set(l){
- const en=l==="en",d=en?EN:AR,h=document.documentElement;
+ L=l;const en=l==="en",d=en?EN:AR,h=document.documentElement;
  h.lang=en?"en":"ar";h.dir=en?"ltr":"rtl";
  nodes.forEach(n=>{const v=d[n.dataset.t];if(v!=null)n.textContent=v});
  document.querySelectorAll("[data-logo]").forEach(i=>i.src="assets/img/logo-"+(en?"en":"ar")+".webp");
- document.querySelectorAll("[data-logo]").forEach(i=>i.alt=en?"RADDA":"ردَّة RADDA");
- const L={prev:["السابق","Previous"],next:["التالي","Next"]};for(const k in L){const e=document.getElementById(k);if(e)e.setAttribute("aria-label",L[k][en?1:0])}
- document.querySelectorAll("[data-shot]").forEach(i=>i.src="assets/img/screen-"+i.dataset.shot+(en?"-en":"")+".webp?v=2");
  document.querySelectorAll("[data-glow]").forEach(i=>i.src="assets/img/glow-"+(en?"en":"ar")+".webp");
+ document.querySelectorAll("img[data-ld]").forEach(i=>i.src=ld(i.dataset.ld));
+ alts.forEach(i=>i.alt=en?i.dataset.altEn:i.dataset.altAr);
  links.forEach(a=>a.href=en?a.dataset.hrefEn:a.dataset.hrefAr);
- railEl.setAttribute("aria-label",en?EN.railL:arL);
- btn.textContent=en?"العربية":"English";
+ pick(cur);
+ btn.textContent=en?"العربية":"English";btn.lang=en?"ar":"en";
  document.title=en?"RADDA ردَّة":"ردَّة RADDA";
  try{localStorage.setItem("radda-lang",l)}catch(e){}
 }
 let start="ar";
 try{const q=new URLSearchParams(location.search).get("lang");start=q||localStorage.getItem("radda-lang")||((navigator.language||"").startsWith("ar")?"ar":"en")}catch(e){}
 if(start==="en")set("en");
-btn.addEventListener("click",()=>set(document.documentElement.lang==="en"?"ar":"en"));
-const step=()=>railEl.querySelector(".frame").offsetWidth+16;
-const go=k=>{const rtl=getComputedStyle(railEl).direction==="rtl";railEl.scrollBy({left:(rtl?-1:1)*k*step(),behavior:"smooth"})};
-document.getElementById("next").addEventListener("click",()=>go(1));
-document.getElementById("prev").addEventListener("click",()=>go(-1));
-railEl.addEventListener("keydown",e=>{if(e.key==="ArrowRight")go(getComputedStyle(railEl).direction==="rtl"?-1:1);if(e.key==="ArrowLeft")go(getComputedStyle(railEl).direction==="rtl"?1:-1)});
+btn.addEventListener("click",()=>set(L==="en"?"ar":"en"));
 }
 </script>
 </body>
