@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ردَّة RADDA</title>
+
 <meta name="description" content="ردَّة: كرة قدم 2 ضد 2 بالسيارات فوق الأسطح. قريبًا على iPhone.">
 <link rel="canonical" href="https://radda.app/">
 <meta property="og:title" content="ردَّة RADDA">
@@ -539,6 +540,13 @@ h2{letter-spacing:-.01em;text-shadow:0 3px 0 rgba(0,0,0,.35)}
 /* v5.8 kids 2x2 */
 .kimg{grid-template-columns:1fr 1fr}
 .kimg img{aspect-ratio:1200/520}
+.kimg img:first-child{grid-column:1/-1;aspect-ratio:1200/440}
+/* v6.0 arena cards 2:1 so landmarks and field both show */
+.ar img,.ar.wide img{aspect-ratio:2/1}
+@media(min-width:601px){.ar.wide img{aspect-ratio:2/1}}
+.kimg img{aspect-ratio:2/1}
+.kimg img:first-child{aspect-ratio:2/1}
+.chap img{aspect-ratio:2/1}
 
 </style>
 </head>
@@ -680,7 +688,7 @@ h2{letter-spacing:-.01em;text-shadow:0 3px 0 rgba(0,0,0,.35)}
    <div class="ar"><img src="assets/img/bn-a_hijazi.webp" alt="" loading="lazy"><div><h3 data-t="a7">سطوح البلد</h3><small data-t="a7c">الفصل 7</small></div></div>
   </div>
   <div class="kids">
-   <div class="kimg"><img src="assets/img/bn-k_toyroom.webp" alt="" loading="lazy"><img src="assets/img/bn-a_candy.webp" alt="" loading="lazy"><img src="assets/img/bn-k_aquarium.webp" alt="" loading="lazy"><img src="assets/img/bn-k_dinopark.webp" alt="" loading="lazy"></div>
+   <div class="kimg"><img src="assets/img/bn-k_toyroom.webp" alt="" loading="lazy"><img src="assets/img/bn-k_candy.webp" alt="" loading="lazy"><img src="assets/img/bn-k_dinopark.webp" alt="" loading="lazy"><img src="assets/img/bn-k_aquarium.webp" alt="" loading="lazy"><img src="assets/img/bn-k_winter.webp" alt="" loading="lazy"><img src="assets/img/bn-k_rocket.webp" alt="" loading="lazy"><img src="assets/img/bn-k_circus.webp" alt="" loading="lazy"></div>
    <div class="kbody"><h3 data-t="kdH">للأبطال الصغار ملاعبهم!</h3><p data-t="kdP">الصغار من عمر 5 إلى 8 سنوات لهم 7 ملاعب ملوّنة خاصة بهم، ويلعبون مع الجميع في نفس المباراة!</p><div class="kch"><span data-t="kd1">غرفة الألعاب</span><span data-t="kd2">مدينة الحلاوة</span><span data-t="kd3">حديقة الديناصورات</span><span data-t="kd4">حوض الأسماك</span><span data-t="kd5">سطح الشتاء</span><span data-t="kd6">سطح الصواريخ</span><span data-t="kd7">سطح السيرك</span></div></div>
   </div>
  </div>
